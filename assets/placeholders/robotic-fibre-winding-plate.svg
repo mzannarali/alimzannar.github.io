@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#F5F5F5"/>
+  <g><path d="M 160 150 Q 768 88 1440 174" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 202 Q 768 140 1440 226" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 254 Q 768 192 1440 278" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 306 Q 768 244 1440 330" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 358 Q 768 296 1440 382" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 410 Q 768 348 1440 434" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 462 Q 768 400 1440 486" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 514 Q 768 452 1440 538" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 566 Q 768 504 1440 590" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 618 Q 768 556 1440 642" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 670 Q 768 608 1440 694" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><path d="M 160 722 Q 768 660 1440 746" fill="none" stroke="#D2D2D2" stroke-width="1.2"/></g>
+  
+    <g transform="translate(1480, 808) scale(0.18)" fill="#000000" fill-opacity="0.16">
+      <polygon points="125 0 0 0 0 25 100 25 100 100 125 100 125 25 125 0"/>
+      <polygon points="125 100 125 125 200 125 200 150 200 175 200 200 225 200 225 175 225 150 225 125 225 100 125 100"/>
+      <rect y="125" width="25" height="50"/>
+      <rect x="75" y="125" width="25" height="50"/>
+      <rect x="100" y="175" width="25" height="25"/>
+      <rect x="25" y="100" width="50" height="25"/>
+      <rect x="25" y="175" width="50" height="25"/>
+    </g>
+  
+</svg>

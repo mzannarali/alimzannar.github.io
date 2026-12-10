@@ -1,0 +1,35 @@
+{
+  "slug": "momo-utility-automation",
+  "category": "systems",
+  "trackId": "performance-optimization",
+  "priority": 5,
+  "title": "Momo Studio Tools",
+  "subtitle": "Rhino Python Worksession Profiler & Batch PDFs",
+  "source": "BAD",
+  "year": "2025 - 2026",
+  "location": "Beirut",
+  "role": "Tooling Author",
+  "team": "Computational Design: Ali Mzannar | Studio Tooling: BAD",
+  "software": [
+    "Python",
+    "RhinoScript",
+    "RhinoCommon"
+  ],
+  "description": "Custom Rhino Python commands automating studio production tasks, including batch PDF plan exports from 3D tower models and color-coded viewport profiling of heavy worksession geometry.",
+  "challenge": "Large multi-user Rhino worksessions slow down teams when heavy blocks and layers remain hidden.",
+  "methodology": "Profiled object byte sizes via RhinoCommon and automated title-blocked PDF plot pipelines.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {
+    "motion": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif"
+  },
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Still frame of the Rhino worksession object-size visualizer."
+    }
+  ]
+}

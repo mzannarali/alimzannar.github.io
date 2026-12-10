@@ -1,0 +1,37 @@
+{
+  "slug": "robotic-fibre-winding",
+  "category": "research",
+  "trackId": "advanced-digital-fabrication",
+  "priority": 1,
+  "title": "Robotic Fibre Winding",
+  "subtitle": "Filament winding syntax and 6-axis KUKA path planning",
+  "source": "ITECH",
+  "year": "2025",
+  "location": "Stuttgart",
+  "role": "Computational Researcher",
+  "team": "Ali Mzannar (ITECH Research)",
+  "software": [
+    "KUKA|prc",
+    "Python",
+    "Grasshopper"
+  ],
+  "description": "Pathfinding and winding syntax for coreless robotic filament winding. Python scripts convert target garment geometry into collision-free 6-axis KUKA trajectories verified in KUKA|prc.",
+  "challenge": "Non-convex anchor rings induce wrist singularities and frame collisions during continuous winding.",
+  "methodology": "Ordered winding sequence graphs in Python and checked tool-axis reachability inside KUKA|prc before physical trials.",
+  "projectLogos": [
+    "assets/logo/ICD.svg",
+    "assets/logo/ITKE.svg",
+    "assets/logo/IntCDC.svg"
+  ],
+  "existingMedia": {
+    "cover": "assets/images/fibre-winding.jpeg"
+  },
+  "suggestedMedia": [
+    {
+      "slot": "motion",
+      "filename": "motion.mp4",
+      "recommendedFormat": "16:9 MP4 (<3MB)",
+      "brief": "Clip of the KUKA arm winding fibre alongside the KUKA|prc path simulation."
+    }
+  ]
+}

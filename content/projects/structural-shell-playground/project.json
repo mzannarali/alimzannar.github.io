@@ -1,0 +1,34 @@
+{
+  "slug": "structural-shell-playground",
+  "category": "research",
+  "trackId": "behavioral-physics-simulation",
+  "priority": 3,
+  "title": "Structural Shell & Playground",
+  "subtitle": "Shell Thickness & Rib Topology Optimization",
+  "source": "ITECH",
+  "year": "2025",
+  "location": "Stuttgart",
+  "role": "Computational Designer",
+  "team": "Ali Mzannar (ITECH Research)",
+  "software": [
+    "Grasshopper",
+    "Karamba3D",
+    "Rhino"
+  ],
+  "description": "Iterative structural sizing in Karamba3D for thin shells and playground canopies. Adjusting local material thickness and rib layouts cuts structural mass while keeping deflection within limits.",
+  "challenge": "Thinning double-curved shells induces local buckling along unsupported edges.",
+  "methodology": "Aligned structural ribs along principal stress trajectories and sized cross sections iteratively in Karamba3D.",
+  "projectLogos": [
+    "assets/logo/ICD.svg",
+    "assets/logo/ITKE.svg",
+    "assets/logo/IntCDC.svg"
+  ],
+  "existingMedia": {
+    "motion": "assets/videos/karamba-playground.gif",
+    "gallery": [
+      "assets/images/karamba-playground-01.webp",
+      "assets/images/karamba-playground-02.webp"
+    ]
+  },
+  "suggestedMedia": []
+}

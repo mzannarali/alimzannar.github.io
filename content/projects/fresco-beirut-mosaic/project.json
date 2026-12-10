@@ -1,0 +1,33 @@
+{
+  "slug": "fresco-beirut-mosaic",
+  "category": "facades",
+  "trackId": "geometry-rationalization",
+  "priority": 7,
+  "title": "Fresco Beirut",
+  "subtitle": "Algorithmic Ceramic Tiling & Slab Coordination",
+  "source": "BAD",
+  "year": "2025",
+  "location": "Beirut",
+  "role": "Computational Designer",
+  "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Grasshopper",
+    "C#",
+    "Rhino"
+  ],
+  "description": "Facade ceramic tiling system for Fresco in Beirut. A C# script samples color data from target imagery to size ceramic tiles while snapping grid breaks directly to structural slab edges and planter curves.",
+  "challenge": "Coordinating varied ceramic module widths with fixed structural slabs and planters without awkward edge cuts.",
+  "methodology": "Wrote a C# clustering script that snaps tile grid seams to architectural datum intersections.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Elevation render of Fresco Beirut showing ceramic tile gradation around planters."
+    }
+  ]
+}

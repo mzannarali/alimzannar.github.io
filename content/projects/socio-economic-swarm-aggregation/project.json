@@ -1,0 +1,34 @@
+{
+  "slug": "socio-economic-swarm-aggregation",
+  "category": "research",
+  "trackId": "data-driven-environments",
+  "priority": 21,
+  "title": "Socio-Economic Swarm Lattice",
+  "subtitle": "Agent-Based Spatial Aggregation from Urban Data",
+  "source": "ITECH",
+  "year": "2025",
+  "location": "Stuttgart",
+  "role": "Computational Researcher",
+  "team": "Ali Mzannar (ITECH Research)",
+  "software": [
+    "Python",
+    "ABxM",
+    "Grasshopper"
+  ],
+  "description": "An ABxM and Python aggregation study that converts socio-economic weights into spatial pheromone gradients, growing a connected lattice whose density follows the underlying data.",
+  "challenge": "Translating non-spatial urban indicators into structurally connected lattice geometry.",
+  "methodology": "Mapped demographic weights to agent branching rules inside ABxM.",
+  "projectLogos": [
+    "assets/logo/ICD.svg",
+    "assets/logo/ITKE.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Orthographic drawing of the swarm lattice with density variations."
+    }
+  ]
+}

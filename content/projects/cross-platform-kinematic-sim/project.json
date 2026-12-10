@@ -1,0 +1,34 @@
+{
+  "slug": "cross-platform-kinematic-sim",
+  "category": "systems",
+  "trackId": "computational-pipelines",
+  "priority": 19,
+  "title": "Blender Kinematic Bridge",
+  "subtitle": "Grasshopper-to-Blender Physics Connector",
+  "source": "ITECH",
+  "year": "2025 - 2026",
+  "location": "Stuttgart",
+  "role": "Computational Researcher",
+  "team": "Ali Mzannar (ITECH Research)",
+  "software": [
+    "Grasshopper",
+    "Blender",
+    "Python"
+  ],
+  "description": "Python connector sending Grasshopper net topology and anchor points into Blender's physics engine to test folding, self-collision, and motion mechanics.",
+  "challenge": "Quasi-static CAD solvers cannot evaluate transient self-collision across flexible net assemblies.",
+  "methodology": "Serialized mesh topology and boundary anchors from Grasshopper into scripted Blender physics loops.",
+  "projectLogos": [
+    "assets/logo/ICD.svg",
+    "assets/logo/ITKE.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Blender viewport capture showing the folding net simulation and anchor constraints."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "algorithmic-bim-integration",
+  "category": "systems",
+  "trackId": "computational-pipelines",
+  "priority": 9,
+  "title": "Rhino.Inside.Revit Pipeline",
+  "subtitle": "Grasshopper DataTrees to Native Revit Families",
+  "source": "BAD",
+  "year": "2025 - 2026",
+  "location": "Practice",
+  "role": "Computational Designer",
+  "team": "Ali Mzannar",
+  "software": [
+    "Rhino.Inside.Revit",
+    "C#",
+    "Grasshopper"
+  ],
+  "description": "Interoperability pipeline converting rationalized NURBS geometry and Grasshopper DataTrees into native Revit adaptive components with structured schedule parameters.",
+  "challenge": "Imported freeform geometry often lands in Revit as static shapes lacking family types or quantity schedules.",
+  "methodology": "Mapped Grasshopper tree paths to Revit family types, level datums, and shared parameters.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Split view of Grasshopper adaptive panels and the resulting Revit BIM schedule."
+    }
+  ]
+}

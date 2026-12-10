@@ -1,0 +1,33 @@
+{
+  "slug": "kora-tower",
+  "category": "architecture",
+  "trackId": "geometry-rationalization",
+  "priority": 11,
+  "title": "Kora Tower",
+  "subtitle": "Tower Massing & Modular Facade Geometry",
+  "source": "BAD",
+  "year": "2025",
+  "location": "Practice",
+  "role": "Architectural & Computational Designer",
+  "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Rhino",
+    "Grasshopper",
+    "Python"
+  ],
+  "description": "Tower massing and facade geometry development at BAD. Parametric slab offsets and modular balcony geometry unified architectural expression with repeatable fabrication blocks.",
+  "challenge": "Maintaining sculptural tower profile variation while standardizing curved edge formwork.",
+  "methodology": "Developed parametric floor-plate and facade panel logic connected to automated 2D fabrication schedules.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Primary architectural render or elevation study of Kora Tower."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#F5F5F5"/>
+  <g><ellipse cx="828" cy="450" rx="144" ry="86" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><ellipse cx="828" cy="450" rx="218" ry="130" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><ellipse cx="828" cy="450" rx="292" ry="174" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><ellipse cx="828" cy="450" rx="366" ry="218" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><ellipse cx="828" cy="450" rx="440" ry="262" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><ellipse cx="828" cy="450" rx="514" ry="306" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><ellipse cx="828" cy="450" rx="588" ry="350" fill="none" stroke="#D2D2D2" stroke-width="1.2"/><ellipse cx="828" cy="450" rx="662" ry="394" fill="none" stroke="#D2D2D2" stroke-width="1.2"/></g>
+  
+    <g transform="translate(1480, 808) scale(0.18)" fill="#000000" fill-opacity="0.16">
+      <polygon points="125 0 0 0 0 25 100 25 100 100 125 100 125 25 125 0"/>
+      <polygon points="125 100 125 125 200 125 200 150 200 175 200 200 225 200 225 175 225 150 225 125 225 100 125 100"/>
+      <rect y="125" width="25" height="50"/>
+      <rect x="75" y="125" width="25" height="50"/>
+      <rect x="100" y="175" width="25" height="25"/>
+      <rect x="25" y="100" width="50" height="25"/>
+      <rect x="25" y="175" width="50" height="25"/>
+    </g>
+  
+</svg>

@@ -1,0 +1,31 @@
+{
+  "slug": "sakura-bay-masterplan",
+  "category": "architecture",
+  "trackId": "data-driven-environments",
+  "priority": 20,
+  "title": "Sakura Bay",
+  "subtitle": "Circle-Packing Coastal Masterplan Concept",
+  "source": "PERSONAL",
+  "year": "2024",
+  "location": "Egypt",
+  "role": "Architectural & Computational Designer",
+  "team": "Ali Mzannar",
+  "software": [
+    "Grasshopper",
+    "Kangaroo2",
+    "Rhino"
+  ],
+  "description": "Conceptual coastal masterplan in Egypt organized through weighted circle packing in Kangaroo2 to balance cluster spacing, shaded courtyards, and pedestrian paths.",
+  "challenge": "Distributing varied hospitality and residential clusters on an irregular coastal parcel.",
+  "methodology": "Ran Kangaroo2 circle-packing constraints alongside solar orientation weights.",
+  "projectLogos": [],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Aerial site plan showing packed courtyard clusters along the coast."
+    }
+  ]
+}

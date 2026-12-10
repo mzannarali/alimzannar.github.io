@@ -1,0 +1,33 @@
+{
+  "slug": "2211-view-analytics",
+  "category": "architecture",
+  "trackId": "performance-optimization",
+  "priority": 6,
+  "title": "2211 Towers",
+  "subtitle": "Cylindrical Tower Placement & Field-Line Envelope",
+  "source": "BAD",
+  "year": "2025",
+  "location": "Practice",
+  "role": "Architectural & Computational Designer",
+  "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Grasshopper",
+    "Python",
+    "Rhino"
+  ],
+  "description": "Architectural massing and envelope articulation for a cluster of cylindrical residential towers. Tower positions were adjusted geometrically to open inter-tower sightlines, while facade ribs follow continuous magnetic field curves.",
+  "challenge": "Preventing circular tower volumes from blocking neighbor sightlines while keeping one consistent facade language.",
+  "methodology": "Computed radial view-cone occlusion in Python and traced charge-driven contour curves across tower skins.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Perspective render or site plan showing the circular towers and facade ribs."
+    }
+  ]
+}

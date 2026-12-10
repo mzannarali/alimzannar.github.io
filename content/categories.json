@@ -1,0 +1,22 @@
+[
+  {
+    "id": "architecture",
+    "label": "Architecture",
+    "description": "Tower massing, spatial envelopes, sightline geometry, and masterplans."
+  },
+  {
+    "id": "facades",
+    "label": "Facades",
+    "description": "Skin rationalization, bitmap perforation, ceramic tiling, and solar baffles."
+  },
+  {
+    "id": "research",
+    "label": "Research",
+    "description": "Robotic fabrication, tension networks, structural FEA, and agent models."
+  },
+  {
+    "id": "systems",
+    "label": "Systems",
+    "description": "BIM pipelines, Rhino Python tools, physics connectors, and geometry libraries."
+  }
+]

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520">
+  <rect width="1600" height="520" fill="#F5F5F5"/>
+  <g><path d="M 180 130 Q 99 286 180 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 318 130 Q 255 286 318 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 456 130 Q 411 286 456 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 594 130 Q 567 286 594 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 732 130 Q 723 286 732 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 870 130 Q 879 286 870 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 1008 130 Q 1035 286 1008 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 1146 130 Q 1191 286 1146 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 1284 130 Q 1347 286 1284 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 1422 130 Q 1503 286 1422 390" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 180 170 Q 800 153.7939011044623 1420 170" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 180 282 Q 800 320.10522272568977 1420 282" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 180 394 Q 800 451.38277830415615 1420 394" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 180 506 Q 800 529.9028721440219 1420 506" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 180 618 Q 800 586.4467755684166 1420 618" fill="none" stroke="#D2D2D2" stroke-width="1.15"/><path d="M 180 730 Q 800 672.0005680200592 1420 730" fill="none" stroke="#D2D2D2" stroke-width="1.15"/></g>
+  
+    <g transform="translate(1480, 432) scale(0.18)" fill="#000000" fill-opacity="0.16">
+      <polygon points="125 0 0 0 0 25 100 25 100 100 125 100 125 25 125 0"/>
+      <polygon points="125 100 125 125 200 125 200 150 200 175 200 200 225 200 225 175 225 150 225 125 225 100 125 100"/>
+      <rect y="125" width="25" height="50"/>
+      <rect x="75" y="125" width="25" height="50"/>
+      <rect x="100" y="175" width="25" height="25"/>
+      <rect x="25" y="100" width="50" height="25"/>
+      <rect x="25" y="175" width="50" height="25"/>
+    </g>
+  
+</svg>

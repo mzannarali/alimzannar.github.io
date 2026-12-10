@@ -1,0 +1,33 @@
+{
+  "slug": "tower-of-gabon-ai",
+  "trackId": "computational-pipelines",
+  "order": 1,
+  "title": "Tower of Gabon",
+  "subtitle": "Tower Massing & Geometry-Locked Visualization",
+  "source": "BAD",
+  "year": "2025",
+  "location": "Gabon",
+  "role": "Architectural & Computational Designer",
+  "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Rhino",
+    "Grasshopper",
+    "ComfyUI"
+  ],
+  "metrics": [],
+  "description": "High-rise massing and facade studies for the Tower of Gabon. Depth maps and vector linework exported from Rhino guided local ComfyUI rendering studies while locking building proportions and tectonic articulation.",
+  "challenge": "Testing multiple facade materiality options rapidly without losing exact tower geometry and floor-to-floor rhythm.",
+  "methodology": "Automated camera alignment, Z-depth passes, and line exports from Rhino into a fixed ComfyUI graph.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Tower of Gabon exterior render alongside its Rhino geometry linework."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "azha-north-coast",
+  "category": "facades",
+  "trackId": "geometry-rationalization",
+  "priority": 4,
+  "title": "Azha North Coast",
+  "subtitle": "Wave Facade Panelization & Shop Sheets",
+  "source": "BAD",
+  "year": "2024 - 2025",
+  "location": "North Coast, Egypt",
+  "role": "Computational Designer",
+  "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Grasshopper",
+    "Rhino",
+    "Python"
+  ],
+  "description": "Panelized a curved coastal facade into discrete blocks and exported hundreds of numbered fabrication drawings directly from the 3D Rhino model. The same drawing pipeline was applied on Kora and Komorebi.",
+  "challenge": "Drafting hundreds of unique curved balcony ribs manually risked fabrication errors and slow revisions.",
+  "methodology": "Built an unrolling and auto-tagging script that outputs dimensioned 2D cutting sheets directly from 3D geometry.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Site photograph or coastal render of the Azha North Coast wave facade."
+    }
+  ]
+}

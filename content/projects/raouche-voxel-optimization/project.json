@@ -1,0 +1,33 @@
+{
+  "slug": "raouche-voxel-optimization",
+  "category": "architecture",
+  "trackId": "performance-optimization",
+  "priority": 2,
+  "title": "Raouche Towers",
+  "subtitle": "High-Rise Massing & Sightline Geometry",
+  "source": "BAD",
+  "year": "2024 - 2025",
+  "location": "Beirut",
+  "role": "Architectural & Computational Designer",
+  "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Grasshopper",
+    "Wallacei",
+    "Rhino"
+  ],
+  "description": "Architectural massing and sightline geometry for a three-tower residential development in Raouche, Beirut. Voxel massing studies balanced Mediterranean sea views across apartments with strict zoning envelopes and floor area targets.",
+  "challenge": "Three closely spaced residential towers risked mutual view obstruction across lower and rear facades.",
+  "methodology": "Evaluated raycast sightline cones per floor voxel and ranked candidate massing configurations in Wallacei.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Architectural massing perspective or axonometric of the three Raouche towers."
+    }
+  ]
+}

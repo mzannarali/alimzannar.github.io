@@ -1,0 +1,12 @@
+{
+  "name": "alimzannar-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AMZ Swiss Computational Design Portfolio & Local Studio CMS",
+  "scripts": {
+    "build": "node studio/build-portfolio.mjs",
+    "studio": "node studio/server.mjs",
+    "qa": "node studio/qa-capture.mjs"
+  }
+}

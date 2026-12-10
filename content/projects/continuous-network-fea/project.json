@@ -1,0 +1,35 @@
+{
+  "slug": "continuous-network-fea",
+  "category": "research",
+  "trackId": "behavioral-physics-simulation",
+  "priority": 18,
+  "title": "Continuous Rope Network FEA",
+  "subtitle": "Non-Linear Large-Deformation Structural Analysis",
+  "source": "ITECH",
+  "year": "2025 - 2026",
+  "location": "Stuttgart",
+  "role": "Computational Researcher",
+  "team": "Ali Mzannar (ITECH Research)",
+  "software": [
+    "Grasshopper",
+    "Karamba3D",
+    "Python"
+  ],
+  "description": "Finite-element analysis of a full-scale continuous rope installation in Karamba3D, checking joint stress and large-deformation behavior under occupancy loads.",
+  "challenge": "Linear beam analysis breaks down when flexible tensile nets deflect under concentrated loads.",
+  "methodology": "Ran incremental non-linear Karamba3D load steps to track utilization and anchor reactions.",
+  "projectLogos": [
+    "assets/logo/ICD.svg",
+    "assets/logo/ITKE.svg",
+    "assets/logo/IntCDC.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Karamba3D utilization and deflection diagram of the loaded rope net."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "agent-based-emergency-propagation",
+  "category": "research",
+  "trackId": "behavioral-physics-simulation",
+  "priority": 22,
+  "title": "Wildfire Propagation Model",
+  "subtitle": "Terrain & Wind-Coupled Agent Simulation",
+  "source": "ITECH",
+  "year": "2025",
+  "location": "Stuttgart",
+  "role": "Computational Researcher",
+  "team": "Ali Mzannar (ITECH Research)",
+  "software": [
+    "Python",
+    "ABxM",
+    "Grasshopper"
+  ],
+  "description": "Agent-based simulation modeling wildfire spread across forested terrain. Agents read slope vectors, fuel density, and wind direction to trace high-risk spread zones over time.",
+  "challenge": "Static risk maps miss how slope and shifting winds accelerate fire fronts unevenly.",
+  "methodology": "Built a terrain-sampling agent loop in Python and ABxM producing timed spread contours.",
+  "projectLogos": [
+    "assets/logo/ICD.svg",
+    "assets/logo/ITKE.svg",
+    "assets/logo/IntCDC.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Plan contour drawing showing terrain slope and simulated fire spread zones."
+    }
+  ]
+}

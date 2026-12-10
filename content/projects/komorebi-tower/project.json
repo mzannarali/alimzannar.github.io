@@ -1,0 +1,33 @@
+{
+  "slug": "komorebi-tower",
+  "category": "architecture",
+  "trackId": "geometry-rationalization",
+  "priority": 13,
+  "title": "Komorebi Tower",
+  "subtitle": "High-Rise Envelope & Balcony Geometry",
+  "source": "BAD",
+  "year": "2025",
+  "location": "Practice",
+  "role": "Architectural & Computational Designer",
+  "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Rhino",
+    "Grasshopper",
+    "Python"
+  ],
+  "description": "High-rise architectural design and parametric envelope studies at BAD. Daylight-informed balcony projections and rationalized slab edges were coordinated across Rhino and documentation drawings.",
+  "challenge": "Balancing deep shaded balcony terraces with clean structural slab continuity across tower levels.",
+  "methodology": "Parametric slab and shading-depth rules paired with automated geometric documentation exports.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Exterior architectural render or massing diagram of Komorebi Tower."
+    }
+  ]
+}

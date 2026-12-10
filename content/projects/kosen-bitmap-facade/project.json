@@ -1,0 +1,33 @@
+{
+  "slug": "kosen-bitmap-facade",
+  "category": "facades",
+  "trackId": "geometry-rationalization",
+  "priority": 12,
+  "title": "Kosen",
+  "subtitle": "Bitmap-Driven Facade Perforation System",
+  "source": "BAD",
+  "year": "2025",
+  "location": "Beirut",
+  "role": "Computational Designer",
+  "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Grasshopper",
+    "Python",
+    "Rhino"
+  ],
+  "description": "A Grasshopper and Python workflow generating variable facade perforations from grayscale bitmaps. Evaluating apertures as lightweight display points kept the Rhino viewport responsive before baking final cutting curves.",
+  "challenge": "Modeling thousands of solid Brep perforations froze the viewport during design reviews.",
+  "methodology": "Sampled pixel luminance values in Python to size apertures and preview patterns before generating fabrication curves.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Perspective render or shaded elevation showing the perforation gradient across the Kosen facade."
+    }
+  ]
+}

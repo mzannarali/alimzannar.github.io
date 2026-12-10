@@ -1,0 +1,33 @@
+{
+  "slug": "saadiyat-environmental-masterplan",
+  "category": "architecture",
+  "trackId": "data-driven-environments",
+  "priority": 15,
+  "title": "Saadiyat Masterplan",
+  "subtitle": "Coastal Plot Orientation & Wind-Vector Geometry",
+  "source": "BAD",
+  "year": "2025",
+  "location": "Abu Dhabi",
+  "role": "Architectural & Computational Designer",
+  "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Grasshopper",
+    "Climate Studio",
+    "Rhino"
+  ],
+  "description": "Coastal masterplan layout shaped by prevailing wind vectors and beach sightline fields so rear residential plots keep open sea views and cooling cross-breezes.",
+  "challenge": "Preventing front-row coastal buildings from blocking views and breezes for inland plots.",
+  "methodology": "Combined Climate Studio wind data with vector-field parcel alignment in Grasshopper.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Masterplan wind vector overlay on the Saadiyat beachfront massing."
+    }
+  ]
+}

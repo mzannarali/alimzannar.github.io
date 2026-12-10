@@ -1,0 +1,32 @@
+{
+  "slug": "amz-rhino-grasshopper-toolkit",
+  "category": "systems",
+  "trackId": "performance-optimization",
+  "priority": 16,
+  "title": "AMZ Geometry Toolkit",
+  "subtitle": "C# & Python Helpers for Spatial Indexing & Panel QC",
+  "source": "PERSONAL",
+  "year": "2024 - 2026",
+  "location": "Stuttgart",
+  "role": "Author",
+  "team": "Ali Mzannar",
+  "software": [
+    "C#",
+    "Python",
+    "RhinoCommon",
+    "Grasshopper"
+  ],
+  "description": "Personal set of C# and Python scripts for Rhino and Grasshopper, covering RTree clash filtering, planar-quad checks, Gaussian curvature grouping, and batch Block placement.",
+  "challenge": "Slow distance loops and ad-hoc script copies across architectural and research models.",
+  "methodology": "Wrapped RTree spatial lookups and geometry validation rules into reusable RhinoCommon helpers.",
+  "projectLogos": [],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Grasshopper definition paired with Rhino viewport planarity diagnostics."
+    }
+  ]
+}

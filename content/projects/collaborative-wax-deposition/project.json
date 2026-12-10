@@ -1,0 +1,35 @@
+{
+  "slug": "collaborative-wax-deposition",
+  "category": "research",
+  "trackId": "advanced-digital-fabrication",
+  "priority": 10,
+  "title": "Collaborative Wax Deposition",
+  "subtitle": "Closed-Loop Sensor Feedback for Robotic Extrusion",
+  "source": "ITECH",
+  "year": "2025 - 2026",
+  "location": "Stuttgart",
+  "role": "Computational Researcher",
+  "team": "Ali Mzannar (ITECH Research)",
+  "software": [
+    "C#",
+    "RobotStudio",
+    "Grasshopper"
+  ],
+  "description": "Closed-loop fabrication setup for spatial wax extrusion. Custom end-effectors and live sensor inputs let human operators steer autonomous robot paths during deposition.",
+  "challenge": "Open-loop robot paths fail when thermoplastic wax cools unevenly or meets manual interventions.",
+  "methodology": "Streamed live path corrections from C# into ABB RobotStudio during active extrusion.",
+  "projectLogos": [
+    "assets/logo/ICD.svg",
+    "assets/logo/ITKE.svg",
+    "assets/logo/IntCDC.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Studio photograph of the extruded wax structure and custom robot end-effector."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "differentiated-net-systems",
+  "category": "research",
+  "trackId": "behavioral-physics-simulation",
+  "priority": 14,
+  "title": "Differentiated Net Systems",
+  "subtitle": "Tension-Driven Mesh Topology & Form-Finding",
+  "source": "ITECH",
+  "year": "2025",
+  "location": "Stuttgart",
+  "role": "Computational Designer",
+  "team": "Ali Mzannar (ITECH Studio)",
+  "software": [
+    "Grasshopper",
+    "Kangaroo2",
+    "Python"
+  ],
+  "description": "Form-finding workflow for differentiated spatial rope nets. Mesh subdivision and rest-length ratios adapt to local tension demands across asymmetric anchor rings before physical assembly.",
+  "challenge": "Uniform rope grids waste material and sag unevenly across irregular boundary rings.",
+  "methodology": "Coupled adaptive mesh subdivision with Kangaroo2 relaxation to equalize membrane tension.",
+  "projectLogos": [
+    "assets/logo/ICD.svg",
+    "assets/logo/ITKE.svg",
+    "assets/logo/IntCDC.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Physical rope prototype or Kangaroo2 tension mesh diagram."
+    }
+  ]
+}

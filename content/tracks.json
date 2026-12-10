@@ -1,0 +1,74 @@
+[
+  {
+    "index": "01",
+    "trackId": "geometry-rationalization",
+    "trackTitle": "Geometry Rationalization & Constructability",
+    "typology": "Topology / Rationalization / Fabrication",
+    "timeline": "2024 - 2026",
+    "category": "Practice",
+    "institution": "BAD",
+    "institutionLogos": ["assets/logo/BAD.svg"],
+    "summary": "Turning curved and bitmap-driven building envelopes into standardized panels and cutting drawings.",
+    "heroLines": ["Geometry", "Rationalization &", "Constructability"]
+  },
+  {
+    "index": "02",
+    "trackId": "computational-pipelines",
+    "trackTitle": "Computational Pipelines & Interoperability",
+    "typology": "BIM / Physics / AI Workflows",
+    "timeline": "2025 - 2026",
+    "category": "Practice & Research",
+    "institution": "BAD, ICD, ITKE",
+    "institutionLogos": ["assets/logo/BAD.svg", "assets/logo/ICD.svg", "assets/logo/ITKE.svg"],
+    "summary": "Data links connecting Rhino and Grasshopper models with Revit families, Blender physics, and depth-guided rendering.",
+    "heroLines": ["Computational", "Pipelines &", "Interoperability"]
+  },
+  {
+    "index": "03",
+    "trackId": "performance-optimization",
+    "trackTitle": "Performance Optimization & Automation",
+    "typology": "Evolutionary Solvers / Daylight / Tooling",
+    "timeline": "2024 - 2026",
+    "category": "Practice & Tooling",
+    "institution": "BAD & Personal",
+    "institutionLogos": ["assets/logo/BAD.svg"],
+    "summary": "Massing solvers, view and solar studies, and custom Python tools for faster Rhino documentation.",
+    "heroLines": ["Performance", "Optimization &", "Automation"]
+  },
+  {
+    "index": "04",
+    "trackId": "data-driven-environments",
+    "trackTitle": "Data-Driven Spatial Environments",
+    "typology": "Masterplanning / Field Lines / ABM",
+    "timeline": "2024 - 2026",
+    "category": "Practice & Research",
+    "institution": "BAD & Research",
+    "institutionLogos": ["assets/logo/BAD.svg", "assets/logo/ICD.svg", "assets/logo/ITKE.svg"],
+    "summary": "Circle packing, vector-field site plans, and spatial agent models built from environmental and urban data.",
+    "heroLines": ["Data-Driven", "Spatial", "Environments"]
+  },
+  {
+    "index": "05",
+    "trackId": "advanced-digital-fabrication",
+    "trackTitle": "Advanced Digital Fabrication",
+    "typology": "Robotics / Kinematics / Material Craft",
+    "timeline": "2024 - 2026",
+    "category": "Research",
+    "institution": "ITECH Stuttgart",
+    "institutionLogos": ["assets/logo/ICD.svg", "assets/logo/ITKE.svg", "assets/logo/IntCDC.svg"],
+    "summary": "KUKA robotic path planning, fibre-winding syntax, and human-robot collaborative wax deposition.",
+    "heroLines": ["Advanced", "Digital", "Fabrication"]
+  },
+  {
+    "index": "06",
+    "trackId": "behavioral-physics-simulation",
+    "trackTitle": "Behavioral Systems & Physics Simulation",
+    "typology": "FEA / Agent Modeling / Form-Finding",
+    "timeline": "2024 - 2026",
+    "category": "Research",
+    "institution": "ITECH Stuttgart",
+    "institutionLogos": ["assets/logo/ICD.svg", "assets/logo/ITKE.svg", "assets/logo/IntCDC.svg"],
+    "summary": "Tension net form-finding, Karamba3D finite-element analysis, and multi-agent spatial simulations.",
+    "heroLines": ["Behavioral", "Systems &", "Simulation"]
+  }
+]

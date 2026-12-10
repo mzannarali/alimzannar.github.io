@@ -1,0 +1,33 @@
+{
+  "slug": "ovium-atrium-solar",
+  "category": "facades",
+  "trackId": "performance-optimization",
+  "priority": 17,
+  "title": "Ovium",
+  "subtitle": "Atrium Skylight & Solar Gain Geometry",
+  "source": "BAD",
+  "year": "2025",
+  "location": "Practice",
+  "role": "Computational Designer",
+  "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
+  "software": [
+    "Grasshopper",
+    "Ladybug",
+    "Rhino"
+  ],
+  "description": "Solar radiation study in Ladybug used to tune skylight openings and shading baffles for a multi-story atrium, bringing daylight to lower floors while limiting summer heat gain.",
+  "challenge": "Peak summer sun overheated upper atrium levels while deep ground-floor spaces lacked daylight.",
+  "methodology": "Mapped seasonal incident radiation in Ladybug to set baffle spacing and louver angles.",
+  "projectLogos": [
+    "assets/logo/BAD.svg"
+  ],
+  "existingMedia": {},
+  "suggestedMedia": [
+    {
+      "slot": "cover",
+      "filename": "cover.webp",
+      "recommendedFormat": "1600×900 WebP or JPG",
+      "brief": "Ladybug solar radiation mesh across the Ovium atrium roof and interior floor plates."
+    }
+  ]
+}
