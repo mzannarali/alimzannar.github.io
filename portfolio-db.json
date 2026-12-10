@@ -2,8 +2,8 @@
   "meta": {
     "brand": "AMZ",
     "owner": "Ali Mzannar",
-    "generatedAt": "2026-12-10T23:27:04.029Z",
-    "trackCount": 6,
+    "generatedAt": "2026-12-10T23:44:56.638Z",
+    "categoryCount": 4,
     "projectCount": 22,
     "realMediaCount": 4,
     "sourcesCount": {
@@ -13,1608 +13,29 @@
       "PERSONAL": 2
     }
   },
-  "tracks": [
+  "categories": [
     {
-      "index": "01",
-      "trackId": "geometry-rationalization",
-      "trackTitle": "Geometry Rationalization & Constructability",
-      "typology": "Topology / Rationalization / Fabrication",
-      "timeline": "2024 - 2026",
-      "category": "Practice",
-      "institution": "BAD",
-      "institutionLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "summary": "Turning curved and bitmap-driven building envelopes into standardized panels and cutting drawings.",
-      "heroLines": [
-        "Geometry",
-        "Rationalization &",
-        "Constructability"
-      ],
-      "projectCount": 5,
-      "realMediaCount": 0,
-      "previewMedia": "assets/placeholders/track-geometry-rationalization.svg",
-      "hasRealPreview": false,
-      "vaultItems": [
-        {
-          "slug": "kosen-bitmap-facade",
-          "title": "Kosen",
-          "subtitle": "Bitmap-Driven Facade Perforation System",
-          "source": "BAD",
-          "year": "2025",
-          "location": "Beirut",
-          "role": "Computational Designer",
-          "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Grasshopper",
-            "Python",
-            "Rhino"
-          ],
-          "description": "A Grasshopper and Python workflow generating variable facade perforations from grayscale bitmaps. Evaluating apertures as lightweight display points kept the Rhino viewport responsive before baking final cutting curves.",
-          "challenge": "Modeling thousands of solid Brep perforations froze the viewport during design reviews.",
-          "methodology": "Sampled pixel luminance values in Python to size apertures and preview patterns before generating fabrication curves.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/kosen-bitmap-facade-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/kosen-bitmap-facade-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/kosen-bitmap-facade-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Perspective render or shaded elevation showing the perforation gradient across the Kosen facade."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "fresco-beirut-mosaic",
-          "title": "Fresco Beirut",
-          "subtitle": "Algorithmic Ceramic Tiling & Slab Coordination",
-          "source": "BAD",
-          "year": "2025",
-          "location": "Beirut",
-          "role": "Computational Designer",
-          "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Grasshopper",
-            "C#",
-            "Rhino"
-          ],
-          "description": "Facade ceramic tiling system for Fresco in Beirut. A C# script samples color data from target imagery to size ceramic tiles while snapping grid breaks directly to structural slab edges and planter curves.",
-          "challenge": "Coordinating varied ceramic module widths with fixed structural slabs and planters without awkward edge cuts.",
-          "methodology": "Wrote a C# clustering script that snaps tile grid seams to architectural datum intersections.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/fresco-beirut-mosaic-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/fresco-beirut-mosaic-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/fresco-beirut-mosaic-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Elevation render of Fresco Beirut showing ceramic tile gradation around planters."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "azha-north-coast",
-          "title": "Azha North Coast",
-          "subtitle": "Wave Facade Panelization & Shop Sheets",
-          "source": "BAD",
-          "year": "2024 - 2025",
-          "location": "North Coast, Egypt",
-          "role": "Computational Designer",
-          "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Grasshopper",
-            "Rhino",
-            "Python"
-          ],
-          "description": "Panelized a curved coastal facade into discrete blocks and exported hundreds of numbered fabrication drawings directly from the 3D Rhino model. The same drawing pipeline was applied on Kora and Komorebi.",
-          "challenge": "Drafting hundreds of unique curved balcony ribs manually risked fabrication errors and slow revisions.",
-          "methodology": "Built an unrolling and auto-tagging script that outputs dimensioned 2D cutting sheets directly from 3D geometry.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/azha-north-coast-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/azha-north-coast-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/azha-north-coast-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Site photograph or coastal render of the Azha North Coast wave facade."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "kora-tower",
-          "title": "Kora Tower",
-          "subtitle": "Tower Massing & Modular Facade Geometry",
-          "source": "BAD",
-          "year": "2025",
-          "location": "Practice",
-          "role": "Architectural & Computational Designer",
-          "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Rhino",
-            "Grasshopper",
-            "Python"
-          ],
-          "description": "Tower massing and facade geometry development at BAD. Parametric slab offsets and modular balcony geometry unified architectural expression with repeatable fabrication blocks.",
-          "challenge": "Maintaining sculptural tower profile variation while standardizing curved edge formwork.",
-          "methodology": "Developed parametric floor-plate and facade panel logic connected to automated 2D fabrication schedules.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/kora-tower-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/kora-tower-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/kora-tower-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Primary architectural render or elevation study of Kora Tower."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "komorebi-tower",
-          "title": "Komorebi Tower",
-          "subtitle": "High-Rise Envelope & Balcony Geometry",
-          "source": "BAD",
-          "year": "2025",
-          "location": "Practice",
-          "role": "Architectural & Computational Designer",
-          "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Rhino",
-            "Grasshopper",
-            "Python"
-          ],
-          "description": "High-rise architectural design and parametric envelope studies at BAD. Daylight-informed balcony projections and rationalized slab edges were coordinated across Rhino and documentation drawings.",
-          "challenge": "Balancing deep shaded balcony terraces with clean structural slab continuity across tower levels.",
-          "methodology": "Parametric slab and shading-depth rules paired with automated geometric documentation exports.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/komorebi-tower-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/komorebi-tower-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/komorebi-tower-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Exterior architectural render or massing diagram of Komorebi Tower."
-            }
-          ],
-          "hasRealMedia": false
-        }
-      ]
+      "id": "architecture",
+      "label": "Architecture",
+      "description": "Tower massing, spatial envelopes, sightline geometry, and masterplans."
     },
     {
-      "index": "02",
-      "trackId": "computational-pipelines",
-      "trackTitle": "Computational Pipelines & Interoperability",
-      "typology": "BIM / Physics / AI Workflows",
-      "timeline": "2025 - 2026",
-      "category": "Practice & Research",
-      "institution": "BAD, ICD, ITKE",
-      "institutionLogos": [
-        "assets/logo/BAD.svg",
-        "assets/logo/ICD.svg",
-        "assets/logo/ITKE.svg"
-      ],
-      "summary": "Data links connecting Rhino and Grasshopper models with Revit families, Blender physics, and depth-guided rendering.",
-      "heroLines": [
-        "Computational",
-        "Pipelines &",
-        "Interoperability"
-      ],
-      "projectCount": 3,
-      "realMediaCount": 1,
-      "previewMedia": "assets/projects/tower-of-gabon-ai/cover.jpeg",
-      "hasRealPreview": true,
-      "vaultItems": [
-        {
-          "slug": "tower-of-gabon-ai",
-          "title": "Tower of Gabon",
-          "subtitle": "Tower Massing & Geometry-Locked Visualization",
-          "source": "BAD",
-          "year": "2025",
-          "location": "Gabon",
-          "role": "Architectural & Computational Designer",
-          "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Rhino",
-            "Grasshopper",
-            "ComfyUI"
-          ],
-          "metrics": [],
-          "description": "High-rise massing and facade studies for the Tower of Gabon. Depth maps and vector linework exported from Rhino guided local ComfyUI rendering studies while locking building proportions and tectonic articulation.",
-          "challenge": "Testing multiple facade materiality options rapidly without losing exact tower geometry and floor-to-floor rhythm.",
-          "methodology": "Automated camera alignment, Z-depth passes, and line exports from Rhino into a fixed ComfyUI graph.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/projects/tower-of-gabon-ai/cover.jpeg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/projects/tower-of-gabon-ai/cover.jpeg",
-            "assets/projects/tower-of-gabon-ai/IMAGE_003.jpeg",
-            "assets/projects/tower-of-gabon-ai/IMAGE_017.jpeg",
-            "assets/projects/tower-of-gabon-ai/IMAGE_019.jpeg",
-            "assets/projects/tower-of-gabon-ai/IMAGE_028.jpeg"
-          ],
-          "placeholderSrc": "assets/placeholders/tower-of-gabon-ai-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Tower of Gabon exterior render alongside its Rhino geometry linework."
-            }
-          ],
-          "hasRealMedia": true
-        },
-        {
-          "slug": "algorithmic-bim-integration",
-          "title": "Rhino.Inside.Revit Pipeline",
-          "subtitle": "Grasshopper DataTrees to Native Revit Families",
-          "source": "BAD",
-          "year": "2025 - 2026",
-          "location": "Practice",
-          "role": "Computational Designer",
-          "team": "Ali Mzannar",
-          "software": [
-            "Rhino.Inside.Revit",
-            "C#",
-            "Grasshopper"
-          ],
-          "description": "Interoperability pipeline converting rationalized NURBS geometry and Grasshopper DataTrees into native Revit adaptive components with structured schedule parameters.",
-          "challenge": "Imported freeform geometry often lands in Revit as static shapes lacking family types or quantity schedules.",
-          "methodology": "Mapped Grasshopper tree paths to Revit family types, level datums, and shared parameters.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/algorithmic-bim-integration-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/algorithmic-bim-integration-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/algorithmic-bim-integration-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Split view of Grasshopper adaptive panels and the resulting Revit BIM schedule."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "cross-platform-kinematic-sim",
-          "title": "Blender Kinematic Bridge",
-          "subtitle": "Grasshopper-to-Blender Physics Connector",
-          "source": "ITECH",
-          "year": "2025 - 2026",
-          "location": "Stuttgart",
-          "role": "Computational Researcher",
-          "team": "Ali Mzannar (ITECH Research)",
-          "software": [
-            "Grasshopper",
-            "Blender",
-            "Python"
-          ],
-          "description": "Python connector sending Grasshopper net topology and anchor points into Blender's physics engine to test folding, self-collision, and motion mechanics.",
-          "challenge": "Quasi-static CAD solvers cannot evaluate transient self-collision across flexible net assemblies.",
-          "methodology": "Serialized mesh topology and boundary anchors from Grasshopper into scripted Blender physics loops.",
-          "projectLogos": [
-            "assets/logo/ICD.svg",
-            "assets/logo/ITKE.svg"
-          ],
-          "coverSrc": "assets/placeholders/cross-platform-kinematic-sim-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/cross-platform-kinematic-sim-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/cross-platform-kinematic-sim-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Blender viewport capture showing the folding net simulation and anchor constraints."
-            }
-          ],
-          "hasRealMedia": false
-        }
-      ]
+      "id": "facades",
+      "label": "Facades",
+      "description": "Skin rationalization, bitmap perforation, ceramic tiling, and solar baffles."
     },
     {
-      "index": "03",
-      "trackId": "performance-optimization",
-      "trackTitle": "Performance Optimization & Automation",
-      "typology": "Evolutionary Solvers / Daylight / Tooling",
-      "timeline": "2024 - 2026",
-      "category": "Practice & Tooling",
-      "institution": "BAD & Personal",
-      "institutionLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "summary": "Massing solvers, view and solar studies, and custom Python tools for faster Rhino documentation.",
-      "heroLines": [
-        "Performance",
-        "Optimization &",
-        "Automation"
-      ],
-      "projectCount": 5,
-      "realMediaCount": 1,
-      "previewMedia": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif",
-      "hasRealPreview": true,
-      "vaultItems": [
-        {
-          "slug": "raouche-voxel-optimization",
-          "title": "Raouche Towers",
-          "subtitle": "High-Rise Massing & Sightline Geometry",
-          "source": "BAD",
-          "year": "2024 - 2025",
-          "location": "Beirut",
-          "role": "Architectural & Computational Designer",
-          "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Grasshopper",
-            "Wallacei",
-            "Rhino"
-          ],
-          "description": "Architectural massing and sightline geometry for a three-tower residential development in Raouche, Beirut. Voxel massing studies balanced Mediterranean sea views across apartments with strict zoning envelopes and floor area targets.",
-          "challenge": "Three closely spaced residential towers risked mutual view obstruction across lower and rear facades.",
-          "methodology": "Evaluated raycast sightline cones per floor voxel and ranked candidate massing configurations in Wallacei.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/raouche-voxel-optimization-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/raouche-voxel-optimization-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/raouche-voxel-optimization-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Architectural massing perspective or axonometric of the three Raouche towers."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "2211-view-analytics",
-          "title": "2211 Towers",
-          "subtitle": "Cylindrical Tower Placement & Field-Line Envelope",
-          "source": "BAD",
-          "year": "2025",
-          "location": "Practice",
-          "role": "Architectural & Computational Designer",
-          "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Grasshopper",
-            "Python",
-            "Rhino"
-          ],
-          "description": "Architectural massing and envelope articulation for a cluster of cylindrical residential towers. Tower positions were adjusted geometrically to open inter-tower sightlines, while facade ribs follow continuous magnetic field curves.",
-          "challenge": "Preventing circular tower volumes from blocking neighbor sightlines while keeping one consistent facade language.",
-          "methodology": "Computed radial view-cone occlusion in Python and traced charge-driven contour curves across tower skins.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/2211-view-analytics-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/2211-view-analytics-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/2211-view-analytics-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Perspective render or site plan showing the circular towers and facade ribs."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "ovium-atrium-solar",
-          "title": "Ovium",
-          "subtitle": "Atrium Skylight & Solar Gain Geometry",
-          "source": "BAD",
-          "year": "2025",
-          "location": "Practice",
-          "role": "Computational Designer",
-          "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Grasshopper",
-            "Ladybug",
-            "Rhino"
-          ],
-          "description": "Solar radiation study in Ladybug used to tune skylight openings and shading baffles for a multi-story atrium, bringing daylight to lower floors while limiting summer heat gain.",
-          "challenge": "Peak summer sun overheated upper atrium levels while deep ground-floor spaces lacked daylight.",
-          "methodology": "Mapped seasonal incident radiation in Ladybug to set baffle spacing and louver angles.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/ovium-atrium-solar-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/ovium-atrium-solar-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/ovium-atrium-solar-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Ladybug solar radiation mesh across the Ovium atrium roof and interior floor plates."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "momo-utility-automation",
-          "title": "Momo Studio Tools",
-          "subtitle": "Rhino Python Worksession Profiler & Batch PDFs",
-          "source": "BAD",
-          "year": "2025 - 2026",
-          "location": "Beirut",
-          "role": "Tooling Author",
-          "team": "Computational Design: Ali Mzannar | Studio Tooling: BAD",
-          "software": [
-            "Python",
-            "RhinoScript",
-            "RhinoCommon"
-          ],
-          "description": "Custom Rhino Python commands automating studio production tasks, including batch PDF plan exports from 3D tower models and color-coded viewport profiling of heavy worksession geometry.",
-          "challenge": "Large multi-user Rhino worksessions slow down teams when heavy blocks and layers remain hidden.",
-          "methodology": "Profiled object byte sizes via RhinoCommon and automated title-blocked PDF plot pipelines.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif",
-          "videoSrc": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif",
-          "gallery": [
-            "assets/placeholders/momo-utility-automation-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/momo-utility-automation-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Still frame of the Rhino worksession object-size visualizer."
-            }
-          ],
-          "hasRealMedia": true
-        },
-        {
-          "slug": "amz-rhino-grasshopper-toolkit",
-          "title": "AMZ Geometry Toolkit",
-          "subtitle": "C# & Python Helpers for Spatial Indexing & Panel QC",
-          "source": "PERSONAL",
-          "year": "2024 - 2026",
-          "location": "Stuttgart",
-          "role": "Author",
-          "team": "Ali Mzannar",
-          "software": [
-            "C#",
-            "Python",
-            "RhinoCommon",
-            "Grasshopper"
-          ],
-          "description": "Personal set of C# and Python scripts for Rhino and Grasshopper, covering RTree clash filtering, planar-quad checks, Gaussian curvature grouping, and batch Block placement.",
-          "challenge": "Slow distance loops and ad-hoc script copies across architectural and research models.",
-          "methodology": "Wrapped RTree spatial lookups and geometry validation rules into reusable RhinoCommon helpers.",
-          "projectLogos": [],
-          "coverSrc": "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Grasshopper definition paired with Rhino viewport planarity diagnostics."
-            }
-          ],
-          "hasRealMedia": false
-        }
-      ]
+      "id": "research",
+      "label": "Research",
+      "description": "Robotic fabrication, tension networks, structural FEA, and agent models."
     },
     {
-      "index": "04",
-      "trackId": "data-driven-environments",
-      "trackTitle": "Data-Driven Spatial Environments",
-      "typology": "Masterplanning / Field Lines / ABM",
-      "timeline": "2024 - 2026",
-      "category": "Practice & Research",
-      "institution": "BAD & Research",
-      "institutionLogos": [
-        "assets/logo/BAD.svg",
-        "assets/logo/ICD.svg",
-        "assets/logo/ITKE.svg"
-      ],
-      "summary": "Circle packing, vector-field site plans, and spatial agent models built from environmental and urban data.",
-      "heroLines": [
-        "Data-Driven",
-        "Spatial",
-        "Environments"
-      ],
-      "projectCount": 3,
-      "realMediaCount": 0,
-      "previewMedia": "assets/placeholders/track-data-driven-environments.svg",
-      "hasRealPreview": false,
-      "vaultItems": [
-        {
-          "slug": "sakura-bay-masterplan",
-          "title": "Sakura Bay",
-          "subtitle": "Circle-Packing Coastal Masterplan Concept",
-          "source": "PERSONAL",
-          "year": "2024",
-          "location": "Egypt",
-          "role": "Architectural & Computational Designer",
-          "team": "Ali Mzannar",
-          "software": [
-            "Grasshopper",
-            "Kangaroo2",
-            "Rhino"
-          ],
-          "description": "Conceptual coastal masterplan in Egypt organized through weighted circle packing in Kangaroo2 to balance cluster spacing, shaded courtyards, and pedestrian paths.",
-          "challenge": "Distributing varied hospitality and residential clusters on an irregular coastal parcel.",
-          "methodology": "Ran Kangaroo2 circle-packing constraints alongside solar orientation weights.",
-          "projectLogos": [],
-          "coverSrc": "assets/placeholders/sakura-bay-masterplan-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/sakura-bay-masterplan-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/sakura-bay-masterplan-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Aerial site plan showing packed courtyard clusters along the coast."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "saadiyat-environmental-masterplan",
-          "title": "Saadiyat Masterplan",
-          "subtitle": "Coastal Plot Orientation & Wind-Vector Geometry",
-          "source": "BAD",
-          "year": "2025",
-          "location": "Abu Dhabi",
-          "role": "Architectural & Computational Designer",
-          "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-          "software": [
-            "Grasshopper",
-            "Climate Studio",
-            "Rhino"
-          ],
-          "description": "Coastal masterplan layout shaped by prevailing wind vectors and beach sightline fields so rear residential plots keep open sea views and cooling cross-breezes.",
-          "challenge": "Preventing front-row coastal buildings from blocking views and breezes for inland plots.",
-          "methodology": "Combined Climate Studio wind data with vector-field parcel alignment in Grasshopper.",
-          "projectLogos": [
-            "assets/logo/BAD.svg"
-          ],
-          "coverSrc": "assets/placeholders/saadiyat-environmental-masterplan-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/saadiyat-environmental-masterplan-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/saadiyat-environmental-masterplan-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Masterplan wind vector overlay on the Saadiyat beachfront massing."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "socio-economic-swarm-aggregation",
-          "title": "Socio-Economic Swarm Lattice",
-          "subtitle": "Agent-Based Spatial Aggregation from Urban Data",
-          "source": "ITECH",
-          "year": "2025",
-          "location": "Stuttgart",
-          "role": "Computational Researcher",
-          "team": "Ali Mzannar (ITECH Research)",
-          "software": [
-            "Python",
-            "ABxM",
-            "Grasshopper"
-          ],
-          "description": "An ABxM and Python aggregation study that converts socio-economic weights into spatial pheromone gradients, growing a connected lattice whose density follows the underlying data.",
-          "challenge": "Translating non-spatial urban indicators into structurally connected lattice geometry.",
-          "methodology": "Mapped demographic weights to agent branching rules inside ABxM.",
-          "projectLogos": [
-            "assets/logo/ICD.svg",
-            "assets/logo/ITKE.svg"
-          ],
-          "coverSrc": "assets/placeholders/socio-economic-swarm-aggregation-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/socio-economic-swarm-aggregation-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/socio-economic-swarm-aggregation-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Orthographic drawing of the swarm lattice with density variations."
-            }
-          ],
-          "hasRealMedia": false
-        }
-      ]
-    },
-    {
-      "index": "05",
-      "trackId": "advanced-digital-fabrication",
-      "trackTitle": "Advanced Digital Fabrication",
-      "typology": "Robotics / Kinematics / Material Craft",
-      "timeline": "2024 - 2026",
-      "category": "Research",
-      "institution": "ITECH Stuttgart",
-      "institutionLogos": [
-        "assets/logo/ICD.svg",
-        "assets/logo/ITKE.svg",
-        "assets/logo/IntCDC.svg"
-      ],
-      "summary": "KUKA robotic path planning, fibre-winding syntax, and human-robot collaborative wax deposition.",
-      "heroLines": [
-        "Advanced",
-        "Digital",
-        "Fabrication"
-      ],
-      "projectCount": 2,
-      "realMediaCount": 1,
-      "previewMedia": "assets/images/fibre-winding.jpeg",
-      "hasRealPreview": true,
-      "vaultItems": [
-        {
-          "slug": "robotic-fibre-winding",
-          "title": "Robotic Fibre Winding",
-          "subtitle": "Filament winding syntax and 6-axis KUKA path planning",
-          "source": "ITECH",
-          "year": "2025",
-          "location": "Stuttgart",
-          "role": "Computational Researcher",
-          "team": "Ali Mzannar (ITECH Research)",
-          "software": [
-            "KUKA|prc",
-            "Python",
-            "Grasshopper"
-          ],
-          "description": "Pathfinding and winding syntax for coreless robotic filament winding. Python scripts convert target garment geometry into collision-free 6-axis KUKA trajectories verified in KUKA|prc.",
-          "challenge": "Non-convex anchor rings induce wrist singularities and frame collisions during continuous winding.",
-          "methodology": "Ordered winding sequence graphs in Python and checked tool-axis reachability inside KUKA|prc before physical trials.",
-          "projectLogos": [
-            "assets/logo/ICD.svg",
-            "assets/logo/ITKE.svg",
-            "assets/logo/IntCDC.svg"
-          ],
-          "coverSrc": "assets/images/fibre-winding.jpeg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/images/fibre-winding.jpeg"
-          ],
-          "placeholderSrc": "assets/placeholders/robotic-fibre-winding-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "motion",
-              "filename": "motion.mp4",
-              "recommendedFormat": "16:9 MP4 (<3MB)",
-              "brief": "Clip of the KUKA arm winding fibre alongside the KUKA|prc path simulation."
-            }
-          ],
-          "hasRealMedia": true
-        },
-        {
-          "slug": "collaborative-wax-deposition",
-          "title": "Collaborative Wax Deposition",
-          "subtitle": "Closed-Loop Sensor Feedback for Robotic Extrusion",
-          "source": "ITECH",
-          "year": "2025 - 2026",
-          "location": "Stuttgart",
-          "role": "Computational Researcher",
-          "team": "Ali Mzannar (ITECH Research)",
-          "software": [
-            "C#",
-            "RobotStudio",
-            "Grasshopper"
-          ],
-          "description": "Closed-loop fabrication setup for spatial wax extrusion. Custom end-effectors and live sensor inputs let human operators steer autonomous robot paths during deposition.",
-          "challenge": "Open-loop robot paths fail when thermoplastic wax cools unevenly or meets manual interventions.",
-          "methodology": "Streamed live path corrections from C# into ABB RobotStudio during active extrusion.",
-          "projectLogos": [
-            "assets/logo/ICD.svg",
-            "assets/logo/ITKE.svg",
-            "assets/logo/IntCDC.svg"
-          ],
-          "coverSrc": "assets/placeholders/collaborative-wax-deposition-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/collaborative-wax-deposition-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/collaborative-wax-deposition-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Studio photograph of the extruded wax structure and custom robot end-effector."
-            }
-          ],
-          "hasRealMedia": false
-        }
-      ]
-    },
-    {
-      "index": "06",
-      "trackId": "behavioral-physics-simulation",
-      "trackTitle": "Behavioral Systems & Physics Simulation",
-      "typology": "FEA / Agent Modeling / Form-Finding",
-      "timeline": "2024 - 2026",
-      "category": "Research",
-      "institution": "ITECH Stuttgart",
-      "institutionLogos": [
-        "assets/logo/ICD.svg",
-        "assets/logo/ITKE.svg",
-        "assets/logo/IntCDC.svg"
-      ],
-      "summary": "Tension net form-finding, Karamba3D finite-element analysis, and multi-agent spatial simulations.",
-      "heroLines": [
-        "Behavioral",
-        "Systems &",
-        "Simulation"
-      ],
-      "projectCount": 4,
-      "realMediaCount": 1,
-      "previewMedia": "assets/videos/karamba-playground.gif",
-      "hasRealPreview": true,
-      "vaultItems": [
-        {
-          "slug": "differentiated-net-systems",
-          "title": "Differentiated Net Systems",
-          "subtitle": "Tension-Driven Mesh Topology & Form-Finding",
-          "source": "ITECH",
-          "year": "2025",
-          "location": "Stuttgart",
-          "role": "Computational Designer",
-          "team": "Ali Mzannar (ITECH Studio)",
-          "software": [
-            "Grasshopper",
-            "Kangaroo2",
-            "Python"
-          ],
-          "description": "Form-finding workflow for differentiated spatial rope nets. Mesh subdivision and rest-length ratios adapt to local tension demands across asymmetric anchor rings before physical assembly.",
-          "challenge": "Uniform rope grids waste material and sag unevenly across irregular boundary rings.",
-          "methodology": "Coupled adaptive mesh subdivision with Kangaroo2 relaxation to equalize membrane tension.",
-          "projectLogos": [
-            "assets/logo/ICD.svg",
-            "assets/logo/ITKE.svg",
-            "assets/logo/IntCDC.svg"
-          ],
-          "coverSrc": "assets/placeholders/differentiated-net-systems-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/differentiated-net-systems-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/differentiated-net-systems-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Physical rope prototype or Kangaroo2 tension mesh diagram."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "continuous-network-fea",
-          "title": "Continuous Rope Network FEA",
-          "subtitle": "Non-Linear Large-Deformation Structural Analysis",
-          "source": "ITECH",
-          "year": "2025 - 2026",
-          "location": "Stuttgart",
-          "role": "Computational Researcher",
-          "team": "Ali Mzannar (ITECH Research)",
-          "software": [
-            "Grasshopper",
-            "Karamba3D",
-            "Python"
-          ],
-          "description": "Finite-element analysis of a full-scale continuous rope installation in Karamba3D, checking joint stress and large-deformation behavior under occupancy loads.",
-          "challenge": "Linear beam analysis breaks down when flexible tensile nets deflect under concentrated loads.",
-          "methodology": "Ran incremental non-linear Karamba3D load steps to track utilization and anchor reactions.",
-          "projectLogos": [
-            "assets/logo/ICD.svg",
-            "assets/logo/ITKE.svg",
-            "assets/logo/IntCDC.svg"
-          ],
-          "coverSrc": "assets/placeholders/continuous-network-fea-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/continuous-network-fea-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/continuous-network-fea-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Karamba3D utilization and deflection diagram of the loaded rope net."
-            }
-          ],
-          "hasRealMedia": false
-        },
-        {
-          "slug": "structural-shell-playground",
-          "title": "Structural Shell & Playground",
-          "subtitle": "Shell Thickness & Rib Topology Optimization",
-          "source": "ITECH",
-          "year": "2025",
-          "location": "Stuttgart",
-          "role": "Computational Designer",
-          "team": "Ali Mzannar (ITECH Research)",
-          "software": [
-            "Grasshopper",
-            "Karamba3D",
-            "Rhino"
-          ],
-          "description": "Iterative structural sizing in Karamba3D for thin shells and playground canopies. Adjusting local material thickness and rib layouts cuts structural mass while keeping deflection within limits.",
-          "challenge": "Thinning double-curved shells induces local buckling along unsupported edges.",
-          "methodology": "Aligned structural ribs along principal stress trajectories and sized cross sections iteratively in Karamba3D.",
-          "projectLogos": [
-            "assets/logo/ICD.svg",
-            "assets/logo/ITKE.svg",
-            "assets/logo/IntCDC.svg"
-          ],
-          "coverSrc": "assets/images/karamba-playground-01.webp",
-          "videoSrc": "assets/videos/karamba-playground.gif",
-          "gallery": [
-            "assets/images/karamba-playground-01.webp",
-            "assets/images/karamba-playground-02.webp"
-          ],
-          "placeholderSrc": "assets/placeholders/structural-shell-playground-plate.svg",
-          "suggestedMedia": [],
-          "hasRealMedia": true
-        },
-        {
-          "slug": "agent-based-emergency-propagation",
-          "title": "Wildfire Propagation Model",
-          "subtitle": "Terrain & Wind-Coupled Agent Simulation",
-          "source": "ITECH",
-          "year": "2025",
-          "location": "Stuttgart",
-          "role": "Computational Researcher",
-          "team": "Ali Mzannar (ITECH Research)",
-          "software": [
-            "Python",
-            "ABxM",
-            "Grasshopper"
-          ],
-          "description": "Agent-based simulation modeling wildfire spread across forested terrain. Agents read slope vectors, fuel density, and wind direction to trace high-risk spread zones over time.",
-          "challenge": "Static risk maps miss how slope and shifting winds accelerate fire fronts unevenly.",
-          "methodology": "Built a terrain-sampling agent loop in Python and ABxM producing timed spread contours.",
-          "projectLogos": [
-            "assets/logo/ICD.svg",
-            "assets/logo/ITKE.svg",
-            "assets/logo/IntCDC.svg"
-          ],
-          "coverSrc": "assets/placeholders/agent-based-emergency-propagation-plate.svg",
-          "videoSrc": "",
-          "gallery": [
-            "assets/placeholders/agent-based-emergency-propagation-plate.svg"
-          ],
-          "placeholderSrc": "assets/placeholders/agent-based-emergency-propagation-plate.svg",
-          "suggestedMedia": [
-            {
-              "slot": "cover",
-              "filename": "cover.webp",
-              "recommendedFormat": "1600×900 WebP or JPG",
-              "brief": "Plan contour drawing showing terrain slope and simulated fire spread zones."
-            }
-          ],
-          "hasRealMedia": false
-        }
-      ]
+      "id": "systems",
+      "label": "Systems",
+      "description": "BIM pipelines, Rhino Python tools, physics connectors, and geometry libraries."
     }
   ],
   "projects": [
-    {
-      "slug": "kosen-bitmap-facade",
-      "category": "facades",
-      "trackId": "geometry-rationalization",
-      "priority": 12,
-      "title": "Kosen",
-      "subtitle": "Bitmap-Driven Facade Perforation System",
-      "source": "BAD",
-      "year": "2025",
-      "location": "Beirut",
-      "role": "Computational Designer",
-      "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Grasshopper",
-        "Python",
-        "Rhino"
-      ],
-      "description": "A Grasshopper and Python workflow generating variable facade perforations from grayscale bitmaps. Evaluating apertures as lightweight display points kept the Rhino viewport responsive before baking final cutting curves.",
-      "challenge": "Modeling thousands of solid Brep perforations froze the viewport during design reviews.",
-      "methodology": "Sampled pixel luminance values in Python to size apertures and preview patterns before generating fabrication curves.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Perspective render or shaded elevation showing the perforation gradient across the Kosen facade."
-        }
-      ],
-      "coverSrc": "assets/placeholders/kosen-bitmap-facade-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/kosen-bitmap-facade-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/kosen-bitmap-facade-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "fresco-beirut-mosaic",
-      "category": "facades",
-      "trackId": "geometry-rationalization",
-      "priority": 7,
-      "title": "Fresco Beirut",
-      "subtitle": "Algorithmic Ceramic Tiling & Slab Coordination",
-      "source": "BAD",
-      "year": "2025",
-      "location": "Beirut",
-      "role": "Computational Designer",
-      "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Grasshopper",
-        "C#",
-        "Rhino"
-      ],
-      "description": "Facade ceramic tiling system for Fresco in Beirut. A C# script samples color data from target imagery to size ceramic tiles while snapping grid breaks directly to structural slab edges and planter curves.",
-      "challenge": "Coordinating varied ceramic module widths with fixed structural slabs and planters without awkward edge cuts.",
-      "methodology": "Wrote a C# clustering script that snaps tile grid seams to architectural datum intersections.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Elevation render of Fresco Beirut showing ceramic tile gradation around planters."
-        }
-      ],
-      "coverSrc": "assets/placeholders/fresco-beirut-mosaic-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/fresco-beirut-mosaic-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/fresco-beirut-mosaic-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "azha-north-coast",
-      "category": "facades",
-      "trackId": "geometry-rationalization",
-      "priority": 4,
-      "title": "Azha North Coast",
-      "subtitle": "Wave Facade Panelization & Shop Sheets",
-      "source": "BAD",
-      "year": "2024 - 2025",
-      "location": "North Coast, Egypt",
-      "role": "Computational Designer",
-      "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Grasshopper",
-        "Rhino",
-        "Python"
-      ],
-      "description": "Panelized a curved coastal facade into discrete blocks and exported hundreds of numbered fabrication drawings directly from the 3D Rhino model. The same drawing pipeline was applied on Kora and Komorebi.",
-      "challenge": "Drafting hundreds of unique curved balcony ribs manually risked fabrication errors and slow revisions.",
-      "methodology": "Built an unrolling and auto-tagging script that outputs dimensioned 2D cutting sheets directly from 3D geometry.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Site photograph or coastal render of the Azha North Coast wave facade."
-        }
-      ],
-      "coverSrc": "assets/placeholders/azha-north-coast-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/azha-north-coast-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/azha-north-coast-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "kora-tower",
-      "category": "architecture",
-      "trackId": "geometry-rationalization",
-      "priority": 11,
-      "title": "Kora Tower",
-      "subtitle": "Tower Massing & Modular Facade Geometry",
-      "source": "BAD",
-      "year": "2025",
-      "location": "Practice",
-      "role": "Architectural & Computational Designer",
-      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Rhino",
-        "Grasshopper",
-        "Python"
-      ],
-      "description": "Tower massing and facade geometry development at BAD. Parametric slab offsets and modular balcony geometry unified architectural expression with repeatable fabrication blocks.",
-      "challenge": "Maintaining sculptural tower profile variation while standardizing curved edge formwork.",
-      "methodology": "Developed parametric floor-plate and facade panel logic connected to automated 2D fabrication schedules.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Primary architectural render or elevation study of Kora Tower."
-        }
-      ],
-      "coverSrc": "assets/placeholders/kora-tower-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/kora-tower-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/kora-tower-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "komorebi-tower",
-      "category": "architecture",
-      "trackId": "geometry-rationalization",
-      "priority": 13,
-      "title": "Komorebi Tower",
-      "subtitle": "High-Rise Envelope & Balcony Geometry",
-      "source": "BAD",
-      "year": "2025",
-      "location": "Practice",
-      "role": "Architectural & Computational Designer",
-      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Rhino",
-        "Grasshopper",
-        "Python"
-      ],
-      "description": "High-rise architectural design and parametric envelope studies at BAD. Daylight-informed balcony projections and rationalized slab edges were coordinated across Rhino and documentation drawings.",
-      "challenge": "Balancing deep shaded balcony terraces with clean structural slab continuity across tower levels.",
-      "methodology": "Parametric slab and shading-depth rules paired with automated geometric documentation exports.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Exterior architectural render or massing diagram of Komorebi Tower."
-        }
-      ],
-      "coverSrc": "assets/placeholders/komorebi-tower-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/komorebi-tower-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/komorebi-tower-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "tower-of-gabon-ai",
-      "trackId": "computational-pipelines",
-      "order": 1,
-      "title": "Tower of Gabon",
-      "subtitle": "Tower Massing & Geometry-Locked Visualization",
-      "source": "BAD",
-      "year": "2025",
-      "location": "Gabon",
-      "role": "Architectural & Computational Designer",
-      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Rhino",
-        "Grasshopper",
-        "ComfyUI"
-      ],
-      "metrics": [],
-      "description": "High-rise massing and facade studies for the Tower of Gabon. Depth maps and vector linework exported from Rhino guided local ComfyUI rendering studies while locking building proportions and tectonic articulation.",
-      "challenge": "Testing multiple facade materiality options rapidly without losing exact tower geometry and floor-to-floor rhythm.",
-      "methodology": "Automated camera alignment, Z-depth passes, and line exports from Rhino into a fixed ComfyUI graph.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Tower of Gabon exterior render alongside its Rhino geometry linework."
-        }
-      ],
-      "coverSrc": "assets/projects/tower-of-gabon-ai/cover.jpeg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/projects/tower-of-gabon-ai/cover.jpeg",
-        "assets/projects/tower-of-gabon-ai/IMAGE_003.jpeg",
-        "assets/projects/tower-of-gabon-ai/IMAGE_017.jpeg",
-        "assets/projects/tower-of-gabon-ai/IMAGE_019.jpeg",
-        "assets/projects/tower-of-gabon-ai/IMAGE_028.jpeg"
-      ],
-      "placeholderSrc": "assets/placeholders/tower-of-gabon-ai-plate.svg",
-      "hasRealMedia": true
-    },
-    {
-      "slug": "algorithmic-bim-integration",
-      "category": "systems",
-      "trackId": "computational-pipelines",
-      "priority": 9,
-      "title": "Rhino.Inside.Revit Pipeline",
-      "subtitle": "Grasshopper DataTrees to Native Revit Families",
-      "source": "BAD",
-      "year": "2025 - 2026",
-      "location": "Practice",
-      "role": "Computational Designer",
-      "team": "Ali Mzannar",
-      "software": [
-        "Rhino.Inside.Revit",
-        "C#",
-        "Grasshopper"
-      ],
-      "description": "Interoperability pipeline converting rationalized NURBS geometry and Grasshopper DataTrees into native Revit adaptive components with structured schedule parameters.",
-      "challenge": "Imported freeform geometry often lands in Revit as static shapes lacking family types or quantity schedules.",
-      "methodology": "Mapped Grasshopper tree paths to Revit family types, level datums, and shared parameters.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Split view of Grasshopper adaptive panels and the resulting Revit BIM schedule."
-        }
-      ],
-      "coverSrc": "assets/placeholders/algorithmic-bim-integration-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/algorithmic-bim-integration-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/algorithmic-bim-integration-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "cross-platform-kinematic-sim",
-      "category": "systems",
-      "trackId": "computational-pipelines",
-      "priority": 19,
-      "title": "Blender Kinematic Bridge",
-      "subtitle": "Grasshopper-to-Blender Physics Connector",
-      "source": "ITECH",
-      "year": "2025 - 2026",
-      "location": "Stuttgart",
-      "role": "Computational Researcher",
-      "team": "Ali Mzannar (ITECH Research)",
-      "software": [
-        "Grasshopper",
-        "Blender",
-        "Python"
-      ],
-      "description": "Python connector sending Grasshopper net topology and anchor points into Blender's physics engine to test folding, self-collision, and motion mechanics.",
-      "challenge": "Quasi-static CAD solvers cannot evaluate transient self-collision across flexible net assemblies.",
-      "methodology": "Serialized mesh topology and boundary anchors from Grasshopper into scripted Blender physics loops.",
-      "projectLogos": [
-        "assets/logo/ICD.svg",
-        "assets/logo/ITKE.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Blender viewport capture showing the folding net simulation and anchor constraints."
-        }
-      ],
-      "coverSrc": "assets/placeholders/cross-platform-kinematic-sim-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/cross-platform-kinematic-sim-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/cross-platform-kinematic-sim-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "raouche-voxel-optimization",
-      "category": "architecture",
-      "trackId": "performance-optimization",
-      "priority": 2,
-      "title": "Raouche Towers",
-      "subtitle": "High-Rise Massing & Sightline Geometry",
-      "source": "BAD",
-      "year": "2024 - 2025",
-      "location": "Beirut",
-      "role": "Architectural & Computational Designer",
-      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Grasshopper",
-        "Wallacei",
-        "Rhino"
-      ],
-      "description": "Architectural massing and sightline geometry for a three-tower residential development in Raouche, Beirut. Voxel massing studies balanced Mediterranean sea views across apartments with strict zoning envelopes and floor area targets.",
-      "challenge": "Three closely spaced residential towers risked mutual view obstruction across lower and rear facades.",
-      "methodology": "Evaluated raycast sightline cones per floor voxel and ranked candidate massing configurations in Wallacei.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Architectural massing perspective or axonometric of the three Raouche towers."
-        }
-      ],
-      "coverSrc": "assets/placeholders/raouche-voxel-optimization-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/raouche-voxel-optimization-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/raouche-voxel-optimization-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "2211-view-analytics",
-      "category": "architecture",
-      "trackId": "performance-optimization",
-      "priority": 6,
-      "title": "2211 Towers",
-      "subtitle": "Cylindrical Tower Placement & Field-Line Envelope",
-      "source": "BAD",
-      "year": "2025",
-      "location": "Practice",
-      "role": "Architectural & Computational Designer",
-      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Grasshopper",
-        "Python",
-        "Rhino"
-      ],
-      "description": "Architectural massing and envelope articulation for a cluster of cylindrical residential towers. Tower positions were adjusted geometrically to open inter-tower sightlines, while facade ribs follow continuous magnetic field curves.",
-      "challenge": "Preventing circular tower volumes from blocking neighbor sightlines while keeping one consistent facade language.",
-      "methodology": "Computed radial view-cone occlusion in Python and traced charge-driven contour curves across tower skins.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Perspective render or site plan showing the circular towers and facade ribs."
-        }
-      ],
-      "coverSrc": "assets/placeholders/2211-view-analytics-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/2211-view-analytics-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/2211-view-analytics-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "ovium-atrium-solar",
-      "category": "facades",
-      "trackId": "performance-optimization",
-      "priority": 17,
-      "title": "Ovium",
-      "subtitle": "Atrium Skylight & Solar Gain Geometry",
-      "source": "BAD",
-      "year": "2025",
-      "location": "Practice",
-      "role": "Computational Designer",
-      "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Grasshopper",
-        "Ladybug",
-        "Rhino"
-      ],
-      "description": "Solar radiation study in Ladybug used to tune skylight openings and shading baffles for a multi-story atrium, bringing daylight to lower floors while limiting summer heat gain.",
-      "challenge": "Peak summer sun overheated upper atrium levels while deep ground-floor spaces lacked daylight.",
-      "methodology": "Mapped seasonal incident radiation in Ladybug to set baffle spacing and louver angles.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Ladybug solar radiation mesh across the Ovium atrium roof and interior floor plates."
-        }
-      ],
-      "coverSrc": "assets/placeholders/ovium-atrium-solar-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/ovium-atrium-solar-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/ovium-atrium-solar-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "momo-utility-automation",
-      "category": "systems",
-      "trackId": "performance-optimization",
-      "priority": 5,
-      "title": "Momo Studio Tools",
-      "subtitle": "Rhino Python Worksession Profiler & Batch PDFs",
-      "source": "BAD",
-      "year": "2025 - 2026",
-      "location": "Beirut",
-      "role": "Tooling Author",
-      "team": "Computational Design: Ali Mzannar | Studio Tooling: BAD",
-      "software": [
-        "Python",
-        "RhinoScript",
-        "RhinoCommon"
-      ],
-      "description": "Custom Rhino Python commands automating studio production tasks, including batch PDF plan exports from 3D tower models and color-coded viewport profiling of heavy worksession geometry.",
-      "challenge": "Large multi-user Rhino worksessions slow down teams when heavy blocks and layers remain hidden.",
-      "methodology": "Profiled object byte sizes via RhinoCommon and automated title-blocked PDF plot pipelines.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {
-        "motion": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif"
-      },
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Still frame of the Rhino worksession object-size visualizer."
-        }
-      ],
-      "coverSrc": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif",
-      "motionSrc": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif",
-      "gallery": [
-        "assets/placeholders/momo-utility-automation-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/momo-utility-automation-plate.svg",
-      "hasRealMedia": true
-    },
-    {
-      "slug": "amz-rhino-grasshopper-toolkit",
-      "category": "systems",
-      "trackId": "performance-optimization",
-      "priority": 16,
-      "title": "AMZ Geometry Toolkit",
-      "subtitle": "C# & Python Helpers for Spatial Indexing & Panel QC",
-      "source": "PERSONAL",
-      "year": "2024 - 2026",
-      "location": "Stuttgart",
-      "role": "Author",
-      "team": "Ali Mzannar",
-      "software": [
-        "C#",
-        "Python",
-        "RhinoCommon",
-        "Grasshopper"
-      ],
-      "description": "Personal set of C# and Python scripts for Rhino and Grasshopper, covering RTree clash filtering, planar-quad checks, Gaussian curvature grouping, and batch Block placement.",
-      "challenge": "Slow distance loops and ad-hoc script copies across architectural and research models.",
-      "methodology": "Wrapped RTree spatial lookups and geometry validation rules into reusable RhinoCommon helpers.",
-      "projectLogos": [],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Grasshopper definition paired with Rhino viewport planarity diagnostics."
-        }
-      ],
-      "coverSrc": "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "sakura-bay-masterplan",
-      "category": "architecture",
-      "trackId": "data-driven-environments",
-      "priority": 20,
-      "title": "Sakura Bay",
-      "subtitle": "Circle-Packing Coastal Masterplan Concept",
-      "source": "PERSONAL",
-      "year": "2024",
-      "location": "Egypt",
-      "role": "Architectural & Computational Designer",
-      "team": "Ali Mzannar",
-      "software": [
-        "Grasshopper",
-        "Kangaroo2",
-        "Rhino"
-      ],
-      "description": "Conceptual coastal masterplan in Egypt organized through weighted circle packing in Kangaroo2 to balance cluster spacing, shaded courtyards, and pedestrian paths.",
-      "challenge": "Distributing varied hospitality and residential clusters on an irregular coastal parcel.",
-      "methodology": "Ran Kangaroo2 circle-packing constraints alongside solar orientation weights.",
-      "projectLogos": [],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Aerial site plan showing packed courtyard clusters along the coast."
-        }
-      ],
-      "coverSrc": "assets/placeholders/sakura-bay-masterplan-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/sakura-bay-masterplan-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/sakura-bay-masterplan-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "saadiyat-environmental-masterplan",
-      "category": "architecture",
-      "trackId": "data-driven-environments",
-      "priority": 15,
-      "title": "Saadiyat Masterplan",
-      "subtitle": "Coastal Plot Orientation & Wind-Vector Geometry",
-      "source": "BAD",
-      "year": "2025",
-      "location": "Abu Dhabi",
-      "role": "Architectural & Computational Designer",
-      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
-      "software": [
-        "Grasshopper",
-        "Climate Studio",
-        "Rhino"
-      ],
-      "description": "Coastal masterplan layout shaped by prevailing wind vectors and beach sightline fields so rear residential plots keep open sea views and cooling cross-breezes.",
-      "challenge": "Preventing front-row coastal buildings from blocking views and breezes for inland plots.",
-      "methodology": "Combined Climate Studio wind data with vector-field parcel alignment in Grasshopper.",
-      "projectLogos": [
-        "assets/logo/BAD.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Masterplan wind vector overlay on the Saadiyat beachfront massing."
-        }
-      ],
-      "coverSrc": "assets/placeholders/saadiyat-environmental-masterplan-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/saadiyat-environmental-masterplan-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/saadiyat-environmental-masterplan-plate.svg",
-      "hasRealMedia": false
-    },
-    {
-      "slug": "socio-economic-swarm-aggregation",
-      "category": "research",
-      "trackId": "data-driven-environments",
-      "priority": 21,
-      "title": "Socio-Economic Swarm Lattice",
-      "subtitle": "Agent-Based Spatial Aggregation from Urban Data",
-      "source": "ITECH",
-      "year": "2025",
-      "location": "Stuttgart",
-      "role": "Computational Researcher",
-      "team": "Ali Mzannar (ITECH Research)",
-      "software": [
-        "Python",
-        "ABxM",
-        "Grasshopper"
-      ],
-      "description": "An ABxM and Python aggregation study that converts socio-economic weights into spatial pheromone gradients, growing a connected lattice whose density follows the underlying data.",
-      "challenge": "Translating non-spatial urban indicators into structurally connected lattice geometry.",
-      "methodology": "Mapped demographic weights to agent branching rules inside ABxM.",
-      "projectLogos": [
-        "assets/logo/ICD.svg",
-        "assets/logo/ITKE.svg"
-      ],
-      "existingMedia": {},
-      "suggestedMedia": [
-        {
-          "slot": "cover",
-          "filename": "cover.webp",
-          "recommendedFormat": "1600×900 WebP or JPG",
-          "brief": "Orthographic drawing of the swarm lattice with density variations."
-        }
-      ],
-      "coverSrc": "assets/placeholders/socio-economic-swarm-aggregation-plate.svg",
-      "motionSrc": "",
-      "gallery": [
-        "assets/placeholders/socio-economic-swarm-aggregation-plate.svg"
-      ],
-      "placeholderSrc": "assets/placeholders/socio-economic-swarm-aggregation-plate.svg",
-      "hasRealMedia": false
-    },
     {
       "slug": "robotic-fibre-winding",
       "category": "research",
@@ -1651,13 +72,369 @@
           "brief": "Clip of the KUKA arm winding fibre alongside the KUKA|prc path simulation."
         }
       ],
+      "categoryLabel": "Research",
       "coverSrc": "assets/images/fibre-winding.jpeg",
       "motionSrc": "",
       "gallery": [
         "assets/images/fibre-winding.jpeg"
       ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/images/fibre-winding.jpeg"
+        }
+      ],
+      "droppedFiles": [],
       "placeholderSrc": "assets/placeholders/robotic-fibre-winding-plate.svg",
       "hasRealMedia": true
+    },
+    {
+      "slug": "raouche-voxel-optimization",
+      "category": "architecture",
+      "trackId": "performance-optimization",
+      "priority": 2,
+      "title": "Raouche Towers",
+      "subtitle": "High-Rise Massing & Sightline Geometry",
+      "source": "BAD",
+      "year": "2024 - 2025",
+      "location": "Beirut",
+      "role": "Architectural & Computational Designer",
+      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Grasshopper",
+        "Wallacei",
+        "Rhino"
+      ],
+      "description": "Architectural massing and sightline geometry for a three-tower residential development in Raouche, Beirut. Voxel massing studies balanced Mediterranean sea views across apartments with strict zoning envelopes and floor area targets.",
+      "challenge": "Three closely spaced residential towers risked mutual view obstruction across lower and rear facades.",
+      "methodology": "Evaluated raycast sightline cones per floor voxel and ranked candidate massing configurations in Wallacei.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Architectural massing perspective or axonometric of the three Raouche towers."
+        }
+      ],
+      "categoryLabel": "Architecture",
+      "coverSrc": "assets/placeholders/raouche-voxel-optimization-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/raouche-voxel-optimization-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/raouche-voxel-optimization-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/raouche-voxel-optimization-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "structural-shell-playground",
+      "category": "research",
+      "trackId": "behavioral-physics-simulation",
+      "priority": 3,
+      "title": "Structural Shell & Playground",
+      "subtitle": "Shell Thickness & Rib Topology Optimization",
+      "source": "ITECH",
+      "year": "2025",
+      "location": "Stuttgart",
+      "role": "Computational Designer",
+      "team": "Ali Mzannar (ITECH Research)",
+      "software": [
+        "Grasshopper",
+        "Karamba3D",
+        "Rhino"
+      ],
+      "description": "Iterative structural sizing in Karamba3D for thin shells and playground canopies. Adjusting local material thickness and rib layouts cuts structural mass while keeping deflection within limits.",
+      "challenge": "Thinning double-curved shells induces local buckling along unsupported edges.",
+      "methodology": "Aligned structural ribs along principal stress trajectories and sized cross sections iteratively in Karamba3D.",
+      "projectLogos": [
+        "assets/logo/ICD.svg",
+        "assets/logo/ITKE.svg",
+        "assets/logo/IntCDC.svg"
+      ],
+      "existingMedia": {
+        "motion": "assets/videos/karamba-playground.gif",
+        "gallery": [
+          "assets/images/karamba-playground-01.webp",
+          "assets/images/karamba-playground-02.webp"
+        ]
+      },
+      "suggestedMedia": [],
+      "categoryLabel": "Research",
+      "coverSrc": "assets/images/karamba-playground-01.webp",
+      "motionSrc": "assets/videos/karamba-playground.gif",
+      "gallery": [
+        "assets/images/karamba-playground-01.webp",
+        "assets/images/karamba-playground-02.webp"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/images/karamba-playground-01.webp"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/karamba-playground-02.webp"
+        },
+        {
+          "type": "image",
+          "src": "assets/videos/karamba-playground.gif"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/structural-shell-playground-plate.svg",
+      "hasRealMedia": true
+    },
+    {
+      "slug": "azha-north-coast",
+      "category": "facades",
+      "trackId": "geometry-rationalization",
+      "priority": 4,
+      "title": "Azha North Coast",
+      "subtitle": "Wave Facade Panelization & Shop Sheets",
+      "source": "BAD",
+      "year": "2024 - 2025",
+      "location": "North Coast, Egypt",
+      "role": "Computational Designer",
+      "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Grasshopper",
+        "Rhino",
+        "Python"
+      ],
+      "description": "Panelized a curved coastal facade into discrete blocks and exported hundreds of numbered fabrication drawings directly from the 3D Rhino model. The same drawing pipeline was applied on Kora and Komorebi.",
+      "challenge": "Drafting hundreds of unique curved balcony ribs manually risked fabrication errors and slow revisions.",
+      "methodology": "Built an unrolling and auto-tagging script that outputs dimensioned 2D cutting sheets directly from 3D geometry.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Site photograph or coastal render of the Azha North Coast wave facade."
+        }
+      ],
+      "categoryLabel": "Facades",
+      "coverSrc": "assets/placeholders/azha-north-coast-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/azha-north-coast-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/azha-north-coast-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/azha-north-coast-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "momo-utility-automation",
+      "category": "systems",
+      "trackId": "performance-optimization",
+      "priority": 5,
+      "title": "Momo Studio Tools",
+      "subtitle": "Rhino Python Worksession Profiler & Batch PDFs",
+      "source": "BAD",
+      "year": "2025 - 2026",
+      "location": "Beirut",
+      "role": "Tooling Author",
+      "team": "Computational Design: Ali Mzannar | Studio Tooling: BAD",
+      "software": [
+        "Python",
+        "RhinoScript",
+        "RhinoCommon"
+      ],
+      "description": "Custom Rhino Python commands automating studio production tasks, including batch PDF plan exports from 3D tower models and color-coded viewport profiling of heavy worksession geometry.",
+      "challenge": "Large multi-user Rhino worksessions slow down teams when heavy blocks and layers remain hidden.",
+      "methodology": "Profiled object byte sizes via RhinoCommon and automated title-blocked PDF plot pipelines.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {
+        "motion": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif"
+      },
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Still frame of the Rhino worksession object-size visualizer."
+        }
+      ],
+      "categoryLabel": "Systems",
+      "coverSrc": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif",
+      "motionSrc": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif",
+      "gallery": [
+        "assets/placeholders/momo-utility-automation-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/videos/20260611_VISUALIZE-RHINO-WORKESSION-OBJECTS-SIZE.gif"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/momo-utility-automation-plate.svg",
+      "hasRealMedia": true
+    },
+    {
+      "slug": "2211-view-analytics",
+      "category": "architecture",
+      "trackId": "performance-optimization",
+      "priority": 6,
+      "title": "2211 Towers",
+      "subtitle": "Cylindrical Tower Placement & Field-Line Envelope",
+      "source": "BAD",
+      "year": "2025",
+      "location": "Practice",
+      "role": "Architectural & Computational Designer",
+      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Grasshopper",
+        "Python",
+        "Rhino"
+      ],
+      "description": "Architectural massing and envelope articulation for a cluster of cylindrical residential towers. Tower positions were adjusted geometrically to open inter-tower sightlines, while facade ribs follow continuous magnetic field curves.",
+      "challenge": "Preventing circular tower volumes from blocking neighbor sightlines while keeping one consistent facade language.",
+      "methodology": "Computed radial view-cone occlusion in Python and traced charge-driven contour curves across tower skins.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Perspective render or site plan showing the circular towers and facade ribs."
+        }
+      ],
+      "categoryLabel": "Architecture",
+      "coverSrc": "assets/placeholders/2211-view-analytics-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/2211-view-analytics-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/2211-view-analytics-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/2211-view-analytics-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "fresco-beirut-mosaic",
+      "category": "facades",
+      "trackId": "geometry-rationalization",
+      "priority": 7,
+      "title": "Fresco Beirut",
+      "subtitle": "Algorithmic Ceramic Tiling & Slab Coordination",
+      "source": "BAD",
+      "year": "2025",
+      "location": "Beirut",
+      "role": "Computational Designer",
+      "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Grasshopper",
+        "C#",
+        "Rhino"
+      ],
+      "description": "Facade ceramic tiling system for Fresco in Beirut. A C# script samples color data from target imagery to size ceramic tiles while snapping grid breaks directly to structural slab edges and planter curves.",
+      "challenge": "Coordinating varied ceramic module widths with fixed structural slabs and planters without awkward edge cuts.",
+      "methodology": "Wrote a C# clustering script that snaps tile grid seams to architectural datum intersections.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Elevation render of Fresco Beirut showing ceramic tile gradation around planters."
+        }
+      ],
+      "categoryLabel": "Facades",
+      "coverSrc": "assets/placeholders/fresco-beirut-mosaic-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/fresco-beirut-mosaic-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/fresco-beirut-mosaic-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/fresco-beirut-mosaic-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "algorithmic-bim-integration",
+      "category": "systems",
+      "trackId": "computational-pipelines",
+      "priority": 9,
+      "title": "Rhino.Inside.Revit Pipeline",
+      "subtitle": "Grasshopper DataTrees to Native Revit Families",
+      "source": "BAD",
+      "year": "2025 - 2026",
+      "location": "Practice",
+      "role": "Computational Designer",
+      "team": "Ali Mzannar",
+      "software": [
+        "Rhino.Inside.Revit",
+        "C#",
+        "Grasshopper"
+      ],
+      "description": "Interoperability pipeline converting rationalized NURBS geometry and Grasshopper DataTrees into native Revit adaptive components with structured schedule parameters.",
+      "challenge": "Imported freeform geometry often lands in Revit as static shapes lacking family types or quantity schedules.",
+      "methodology": "Mapped Grasshopper tree paths to Revit family types, level datums, and shared parameters.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Split view of Grasshopper adaptive panels and the resulting Revit BIM schedule."
+        }
+      ],
+      "categoryLabel": "Systems",
+      "coverSrc": "assets/placeholders/algorithmic-bim-integration-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/algorithmic-bim-integration-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/algorithmic-bim-integration-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/algorithmic-bim-integration-plate.svg",
+      "hasRealMedia": false
     },
     {
       "slug": "collaborative-wax-deposition",
@@ -1693,12 +470,164 @@
           "brief": "Studio photograph of the extruded wax structure and custom robot end-effector."
         }
       ],
+      "categoryLabel": "Research",
       "coverSrc": "assets/placeholders/collaborative-wax-deposition-plate.svg",
       "motionSrc": "",
       "gallery": [
         "assets/placeholders/collaborative-wax-deposition-plate.svg"
       ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/collaborative-wax-deposition-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
       "placeholderSrc": "assets/placeholders/collaborative-wax-deposition-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "kora-tower",
+      "category": "architecture",
+      "trackId": "geometry-rationalization",
+      "priority": 11,
+      "title": "Kora Tower",
+      "subtitle": "Tower Massing & Modular Facade Geometry",
+      "source": "BAD",
+      "year": "2025",
+      "location": "Practice",
+      "role": "Architectural & Computational Designer",
+      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Rhino",
+        "Grasshopper",
+        "Python"
+      ],
+      "description": "Tower massing and facade geometry development at BAD. Parametric slab offsets and modular balcony geometry unified architectural expression with repeatable fabrication blocks.",
+      "challenge": "Maintaining sculptural tower profile variation while standardizing curved edge formwork.",
+      "methodology": "Developed parametric floor-plate and facade panel logic connected to automated 2D fabrication schedules.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Primary architectural render or elevation study of Kora Tower."
+        }
+      ],
+      "categoryLabel": "Architecture",
+      "coverSrc": "assets/placeholders/kora-tower-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/kora-tower-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/kora-tower-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/kora-tower-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "kosen-bitmap-facade",
+      "category": "facades",
+      "trackId": "geometry-rationalization",
+      "priority": 12,
+      "title": "Kosen",
+      "subtitle": "Bitmap-Driven Facade Perforation System",
+      "source": "BAD",
+      "year": "2025",
+      "location": "Beirut",
+      "role": "Computational Designer",
+      "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Grasshopper",
+        "Python",
+        "Rhino"
+      ],
+      "description": "A Grasshopper and Python workflow generating variable facade perforations from grayscale bitmaps. Evaluating apertures as lightweight display points kept the Rhino viewport responsive before baking final cutting curves.",
+      "challenge": "Modeling thousands of solid Brep perforations froze the viewport during design reviews.",
+      "methodology": "Sampled pixel luminance values in Python to size apertures and preview patterns before generating fabrication curves.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Perspective render or shaded elevation showing the perforation gradient across the Kosen facade."
+        }
+      ],
+      "categoryLabel": "Facades",
+      "coverSrc": "assets/placeholders/kosen-bitmap-facade-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/kosen-bitmap-facade-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/kosen-bitmap-facade-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/kosen-bitmap-facade-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "komorebi-tower",
+      "category": "architecture",
+      "trackId": "geometry-rationalization",
+      "priority": 13,
+      "title": "Komorebi Tower",
+      "subtitle": "High-Rise Envelope & Balcony Geometry",
+      "source": "BAD",
+      "year": "2025",
+      "location": "Practice",
+      "role": "Architectural & Computational Designer",
+      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Rhino",
+        "Grasshopper",
+        "Python"
+      ],
+      "description": "High-rise architectural design and parametric envelope studies at BAD. Daylight-informed balcony projections and rationalized slab edges were coordinated across Rhino and documentation drawings.",
+      "challenge": "Balancing deep shaded balcony terraces with clean structural slab continuity across tower levels.",
+      "methodology": "Parametric slab and shading-depth rules paired with automated geometric documentation exports.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Exterior architectural render or massing diagram of Komorebi Tower."
+        }
+      ],
+      "categoryLabel": "Architecture",
+      "coverSrc": "assets/placeholders/komorebi-tower-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/komorebi-tower-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/komorebi-tower-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/komorebi-tower-plate.svg",
       "hasRealMedia": false
     },
     {
@@ -1735,12 +664,163 @@
           "brief": "Physical rope prototype or Kangaroo2 tension mesh diagram."
         }
       ],
+      "categoryLabel": "Research",
       "coverSrc": "assets/placeholders/differentiated-net-systems-plate.svg",
       "motionSrc": "",
       "gallery": [
         "assets/placeholders/differentiated-net-systems-plate.svg"
       ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/differentiated-net-systems-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
       "placeholderSrc": "assets/placeholders/differentiated-net-systems-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "saadiyat-environmental-masterplan",
+      "category": "architecture",
+      "trackId": "data-driven-environments",
+      "priority": 15,
+      "title": "Saadiyat Masterplan",
+      "subtitle": "Coastal Plot Orientation & Wind-Vector Geometry",
+      "source": "BAD",
+      "year": "2025",
+      "location": "Abu Dhabi",
+      "role": "Architectural & Computational Designer",
+      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Grasshopper",
+        "Climate Studio",
+        "Rhino"
+      ],
+      "description": "Coastal masterplan layout shaped by prevailing wind vectors and beach sightline fields so rear residential plots keep open sea views and cooling cross-breezes.",
+      "challenge": "Preventing front-row coastal buildings from blocking views and breezes for inland plots.",
+      "methodology": "Combined Climate Studio wind data with vector-field parcel alignment in Grasshopper.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Masterplan wind vector overlay on the Saadiyat beachfront massing."
+        }
+      ],
+      "categoryLabel": "Architecture",
+      "coverSrc": "assets/placeholders/saadiyat-environmental-masterplan-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/saadiyat-environmental-masterplan-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/saadiyat-environmental-masterplan-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/saadiyat-environmental-masterplan-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "amz-rhino-grasshopper-toolkit",
+      "category": "systems",
+      "trackId": "performance-optimization",
+      "priority": 16,
+      "title": "AMZ Geometry Toolkit",
+      "subtitle": "C# & Python Helpers for Spatial Indexing & Panel QC",
+      "source": "PERSONAL",
+      "year": "2024 - 2026",
+      "location": "Stuttgart",
+      "role": "Author",
+      "team": "Ali Mzannar",
+      "software": [
+        "C#",
+        "Python",
+        "RhinoCommon",
+        "Grasshopper"
+      ],
+      "description": "Personal set of C# and Python scripts for Rhino and Grasshopper, covering RTree clash filtering, planar-quad checks, Gaussian curvature grouping, and batch Block placement.",
+      "challenge": "Slow distance loops and ad-hoc script copies across architectural and research models.",
+      "methodology": "Wrapped RTree spatial lookups and geometry validation rules into reusable RhinoCommon helpers.",
+      "projectLogos": [],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Grasshopper definition paired with Rhino viewport planarity diagnostics."
+        }
+      ],
+      "categoryLabel": "Systems",
+      "coverSrc": "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/amz-rhino-grasshopper-toolkit-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "ovium-atrium-solar",
+      "category": "facades",
+      "trackId": "performance-optimization",
+      "priority": 17,
+      "title": "Ovium",
+      "subtitle": "Atrium Skylight & Solar Gain Geometry",
+      "source": "BAD",
+      "year": "2025",
+      "location": "Practice",
+      "role": "Computational Designer",
+      "team": "Computational Design: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Grasshopper",
+        "Ladybug",
+        "Rhino"
+      ],
+      "description": "Solar radiation study in Ladybug used to tune skylight openings and shading baffles for a multi-story atrium, bringing daylight to lower floors while limiting summer heat gain.",
+      "challenge": "Peak summer sun overheated upper atrium levels while deep ground-floor spaces lacked daylight.",
+      "methodology": "Mapped seasonal incident radiation in Ladybug to set baffle spacing and louver angles.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Ladybug solar radiation mesh across the Ovium atrium roof and interior floor plates."
+        }
+      ],
+      "categoryLabel": "Facades",
+      "coverSrc": "assets/placeholders/ovium-atrium-solar-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/ovium-atrium-solar-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/ovium-atrium-solar-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/ovium-atrium-solar-plate.svg",
       "hasRealMedia": false
     },
     {
@@ -1777,55 +857,165 @@
           "brief": "Karamba3D utilization and deflection diagram of the loaded rope net."
         }
       ],
+      "categoryLabel": "Research",
       "coverSrc": "assets/placeholders/continuous-network-fea-plate.svg",
       "motionSrc": "",
       "gallery": [
         "assets/placeholders/continuous-network-fea-plate.svg"
       ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/continuous-network-fea-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
       "placeholderSrc": "assets/placeholders/continuous-network-fea-plate.svg",
       "hasRealMedia": false
     },
     {
-      "slug": "structural-shell-playground",
-      "category": "research",
-      "trackId": "behavioral-physics-simulation",
-      "priority": 3,
-      "title": "Structural Shell & Playground",
-      "subtitle": "Shell Thickness & Rib Topology Optimization",
+      "slug": "cross-platform-kinematic-sim",
+      "category": "systems",
+      "trackId": "computational-pipelines",
+      "priority": 19,
+      "title": "Blender Kinematic Bridge",
+      "subtitle": "Grasshopper-to-Blender Physics Connector",
       "source": "ITECH",
-      "year": "2025",
+      "year": "2025 - 2026",
       "location": "Stuttgart",
-      "role": "Computational Designer",
+      "role": "Computational Researcher",
       "team": "Ali Mzannar (ITECH Research)",
       "software": [
         "Grasshopper",
-        "Karamba3D",
-        "Rhino"
+        "Blender",
+        "Python"
       ],
-      "description": "Iterative structural sizing in Karamba3D for thin shells and playground canopies. Adjusting local material thickness and rib layouts cuts structural mass while keeping deflection within limits.",
-      "challenge": "Thinning double-curved shells induces local buckling along unsupported edges.",
-      "methodology": "Aligned structural ribs along principal stress trajectories and sized cross sections iteratively in Karamba3D.",
+      "description": "Python connector sending Grasshopper net topology and anchor points into Blender's physics engine to test folding, self-collision, and motion mechanics.",
+      "challenge": "Quasi-static CAD solvers cannot evaluate transient self-collision across flexible net assemblies.",
+      "methodology": "Serialized mesh topology and boundary anchors from Grasshopper into scripted Blender physics loops.",
       "projectLogos": [
         "assets/logo/ICD.svg",
-        "assets/logo/ITKE.svg",
-        "assets/logo/IntCDC.svg"
+        "assets/logo/ITKE.svg"
       ],
-      "existingMedia": {
-        "motion": "assets/videos/karamba-playground.gif",
-        "gallery": [
-          "assets/images/karamba-playground-01.webp",
-          "assets/images/karamba-playground-02.webp"
-        ]
-      },
-      "suggestedMedia": [],
-      "coverSrc": "assets/images/karamba-playground-01.webp",
-      "motionSrc": "assets/videos/karamba-playground.gif",
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Blender viewport capture showing the folding net simulation and anchor constraints."
+        }
+      ],
+      "categoryLabel": "Systems",
+      "coverSrc": "assets/placeholders/cross-platform-kinematic-sim-plate.svg",
+      "motionSrc": "",
       "gallery": [
-        "assets/images/karamba-playground-01.webp",
-        "assets/images/karamba-playground-02.webp"
+        "assets/placeholders/cross-platform-kinematic-sim-plate.svg"
       ],
-      "placeholderSrc": "assets/placeholders/structural-shell-playground-plate.svg",
-      "hasRealMedia": true
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/cross-platform-kinematic-sim-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/cross-platform-kinematic-sim-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "sakura-bay-masterplan",
+      "category": "architecture",
+      "trackId": "data-driven-environments",
+      "priority": 20,
+      "title": "Sakura Bay",
+      "subtitle": "Circle-Packing Coastal Masterplan Concept",
+      "source": "PERSONAL",
+      "year": "2024",
+      "location": "Egypt",
+      "role": "Architectural & Computational Designer",
+      "team": "Ali Mzannar",
+      "software": [
+        "Grasshopper",
+        "Kangaroo2",
+        "Rhino"
+      ],
+      "description": "Conceptual coastal masterplan in Egypt organized through weighted circle packing in Kangaroo2 to balance cluster spacing, shaded courtyards, and pedestrian paths.",
+      "challenge": "Distributing varied hospitality and residential clusters on an irregular coastal parcel.",
+      "methodology": "Ran Kangaroo2 circle-packing constraints alongside solar orientation weights.",
+      "projectLogos": [],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Aerial site plan showing packed courtyard clusters along the coast."
+        }
+      ],
+      "categoryLabel": "Architecture",
+      "coverSrc": "assets/placeholders/sakura-bay-masterplan-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/sakura-bay-masterplan-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/sakura-bay-masterplan-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/sakura-bay-masterplan-plate.svg",
+      "hasRealMedia": false
+    },
+    {
+      "slug": "socio-economic-swarm-aggregation",
+      "category": "research",
+      "trackId": "data-driven-environments",
+      "priority": 21,
+      "title": "Socio-Economic Swarm Lattice",
+      "subtitle": "Agent-Based Spatial Aggregation from Urban Data",
+      "source": "ITECH",
+      "year": "2025",
+      "location": "Stuttgart",
+      "role": "Computational Researcher",
+      "team": "Ali Mzannar (ITECH Research)",
+      "software": [
+        "Python",
+        "ABxM",
+        "Grasshopper"
+      ],
+      "description": "An ABxM and Python aggregation study that converts socio-economic weights into spatial pheromone gradients, growing a connected lattice whose density follows the underlying data.",
+      "challenge": "Translating non-spatial urban indicators into structurally connected lattice geometry.",
+      "methodology": "Mapped demographic weights to agent branching rules inside ABxM.",
+      "projectLogos": [
+        "assets/logo/ICD.svg",
+        "assets/logo/ITKE.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Orthographic drawing of the swarm lattice with density variations."
+        }
+      ],
+      "categoryLabel": "Research",
+      "coverSrc": "assets/placeholders/socio-economic-swarm-aggregation-plate.svg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/placeholders/socio-economic-swarm-aggregation-plate.svg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/socio-economic-swarm-aggregation-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
+      "placeholderSrc": "assets/placeholders/socio-economic-swarm-aggregation-plate.svg",
+      "hasRealMedia": false
     },
     {
       "slug": "agent-based-emergency-propagation",
@@ -1861,13 +1051,102 @@
           "brief": "Plan contour drawing showing terrain slope and simulated fire spread zones."
         }
       ],
+      "categoryLabel": "Research",
       "coverSrc": "assets/placeholders/agent-based-emergency-propagation-plate.svg",
       "motionSrc": "",
       "gallery": [
         "assets/placeholders/agent-based-emergency-propagation-plate.svg"
       ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/placeholders/agent-based-emergency-propagation-plate.svg"
+        }
+      ],
+      "droppedFiles": [],
       "placeholderSrc": "assets/placeholders/agent-based-emergency-propagation-plate.svg",
       "hasRealMedia": false
+    },
+    {
+      "slug": "tower-of-gabon-ai",
+      "trackId": "computational-pipelines",
+      "order": 1,
+      "title": "Tower of Gabon",
+      "subtitle": "Tower Massing & Geometry-Locked Visualization",
+      "source": "BAD",
+      "year": "2025",
+      "location": "Gabon",
+      "role": "Architectural & Computational Designer",
+      "team": "Design & Computation: Ali Mzannar | Lead Architects: BAD",
+      "software": [
+        "Rhino",
+        "Grasshopper",
+        "ComfyUI"
+      ],
+      "metrics": [],
+      "description": "High-rise massing and facade studies for the Tower of Gabon. Depth maps and vector linework exported from Rhino guided local ComfyUI rendering studies while locking building proportions and tectonic articulation.",
+      "challenge": "Testing multiple facade materiality options rapidly without losing exact tower geometry and floor-to-floor rhythm.",
+      "methodology": "Automated camera alignment, Z-depth passes, and line exports from Rhino into a fixed ComfyUI graph.",
+      "projectLogos": [
+        "assets/logo/BAD.svg"
+      ],
+      "existingMedia": {},
+      "suggestedMedia": [
+        {
+          "slot": "cover",
+          "filename": "cover.webp",
+          "recommendedFormat": "1600×900 WebP or JPG",
+          "brief": "Tower of Gabon exterior render alongside its Rhino geometry linework."
+        }
+      ],
+      "category": "architecture",
+      "categoryLabel": "Architecture",
+      "priority": 99,
+      "coverSrc": "assets/projects/tower-of-gabon-ai/cover.jpeg",
+      "motionSrc": "",
+      "gallery": [
+        "assets/projects/tower-of-gabon-ai/cover.jpeg",
+        "assets/projects/tower-of-gabon-ai/IMAGE_003.jpeg",
+        "assets/projects/tower-of-gabon-ai/IMAGE_017.jpeg",
+        "assets/projects/tower-of-gabon-ai/IMAGE_019.jpeg",
+        "assets/projects/tower-of-gabon-ai/IMAGE_028.jpeg"
+      ],
+      "mediaItems": [
+        {
+          "type": "image",
+          "src": "assets/projects/tower-of-gabon-ai/cover.jpeg",
+          "sourceFile": "cover.jpeg"
+        },
+        {
+          "type": "image",
+          "src": "assets/projects/tower-of-gabon-ai/IMAGE_003.jpeg",
+          "sourceFile": "IMAGE_003.jpeg"
+        },
+        {
+          "type": "image",
+          "src": "assets/projects/tower-of-gabon-ai/IMAGE_017.jpeg",
+          "sourceFile": "IMAGE_017.jpeg"
+        },
+        {
+          "type": "image",
+          "src": "assets/projects/tower-of-gabon-ai/IMAGE_019.jpeg",
+          "sourceFile": "IMAGE_019.jpeg"
+        },
+        {
+          "type": "image",
+          "src": "assets/projects/tower-of-gabon-ai/IMAGE_028.jpeg",
+          "sourceFile": "IMAGE_028.jpeg"
+        }
+      ],
+      "droppedFiles": [
+        "cover.jpeg",
+        "IMAGE_003.jpeg",
+        "IMAGE_017.jpeg",
+        "IMAGE_019.jpeg",
+        "IMAGE_028.jpeg"
+      ],
+      "placeholderSrc": "assets/placeholders/tower-of-gabon-ai-plate.svg",
+      "hasRealMedia": true
     }
   ]
 }

@@ -43,8 +43,21 @@ function sanitizeFilename(raw) {
   if (!ALLOWED_UPLOAD_EXTS.has(ext)) {
     throw new Error(`Unsupported file type "${ext}". Allowed: ${Array.from(ALLOWED_UPLOAD_EXTS).join(', ')}`);
   }
-  const stem = path.basename(base, ext).replace(/[^a-zA-Z0-9._-]+/g, '-').replace(/^-+|-+$/g, '') || 'asset';
+  const stem = path.basename(base, ext).toLowerCase().replace(/[^a-z0-9._-]+/g, '-').replace(/^-+|-+$/g, '') || 'asset';
   return `${stem}${ext}`;
+}
+
+async function hasExactCasePath(rootDir, targetAbsPath) {
+  const rel = path.relative(rootDir, targetAbsPath);
+  if (!rel || rel.startsWith('..') || path.isAbsolute(rel)) return false;
+  const segments = rel.split(path.sep).filter(Boolean);
+  let curr = rootDir;
+  for (const seg of segments) {
+    const entries = await fs.readdir(curr).catch(() => null);
+    if (!entries || !entries.includes(seg)) return false;
+    curr = path.join(curr, seg);
+  }
+  return true;
 }
 
 function sendJson(res, status, data) {
@@ -176,6 +189,11 @@ export function createStudioServer() {
       if (!fileStat || !fileStat.isFile()) {
         res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
         return res.end(`Not found: ${pathname}`);
+      }
+
+      if (!(await hasExactCasePath(SITE_ROOT, target))) {
+        res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
+        return res.end(`Case mismatch (GitHub Pages would 404): ${pathname}`);
       }
 
       const ext = path.extname(target).toLowerCase();

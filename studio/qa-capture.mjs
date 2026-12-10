@@ -1,7 +1,8 @@
 import { createRequire } from 'node:module';
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { buildPortfolio } from './build-portfolio.mjs';
+import { SITE_ROOT, buildPortfolio } from './build-portfolio.mjs';
 import { createStudioServer } from './server.mjs';
 
 const require = createRequire(import.meta.url);
@@ -130,6 +131,23 @@ async function auditRoute(page, baseUrl, routePath, {
 }
 
 async function run() {
+  // Verify Git-tracked files match Linux case-sensitive expectations for GitHub Pages
+  const gitTracked = execFileSync('git', ['ls-files'], { cwd: SITE_ROOT, encoding: 'utf8' })
+    .split(/\r?\n/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const caseViolations = gitTracked.filter((f) => {
+    const ext = path.extname(f);
+    if (!['.html', '.css', '.js', '.mjs', '.json', '.xml'].includes(ext.toLowerCase()) && path.basename(f).toLowerCase() !== '.gitignore') {
+      return false;
+    }
+    return f !== f.toLowerCase();
+  });
+  if (caseViolations.length > 0 || !gitTracked.includes('projects/project.html') || !gitTracked.includes('index.html')) {
+    throw new Error(`Git case-sensitivity check failed: ${JSON.stringify({ caseViolations, hasSubpage: gitTracked.includes('projects/project.html') })}`);
+  }
+  console.log('[QA GIT CASE] Verified lowercase index.html, projects/project.html, .gitignore, CSS/JS/JSON/XML');
+
   await fs.rm(OUT_DIR, { recursive: true, force: true });
   await fs.mkdir(OUT_DIR, { recursive: true });
   await buildPortfolio({ quiet: true });
