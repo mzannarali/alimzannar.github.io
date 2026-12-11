@@ -2,117 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://alimzannar.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=robotic-fibre-winding</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
+    <loc>https://alimzannar.com/projects/project.html?id=geometry-rationalization</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=raouche-voxel-optimization</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
+    <loc>https://alimzannar.com/projects/project.html?id=computational-pipelines</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=structural-shell-playground</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
+    <loc>https://alimzannar.com/projects/project.html?id=performance-optimization</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=azha-north-coast</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
+    <loc>https://alimzannar.com/projects/project.html?id=data-driven-environments</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=momo-utility-automation</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
+    <loc>https://alimzannar.com/projects/project.html?id=advanced-digital-fabrication</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=2211-view-analytics</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=fresco-beirut-mosaic</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=algorithmic-bim-integration</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=collaborative-wax-deposition</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=kora-tower</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=kosen-bitmap-facade</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=komorebi-tower</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=differentiated-net-systems</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=saadiyat-environmental-masterplan</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=amz-rhino-grasshopper-toolkit</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=ovium-atrium-solar</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=continuous-network-fea</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=cross-platform-kinematic-sim</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=sakura-bay-masterplan</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=socio-economic-swarm-aggregation</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=agent-based-emergency-propagation</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://alimzannar.com/projects/project.html?slug=tower-of-gabon-ai</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.80</priority>
+    <loc>https://alimzannar.com/projects/project.html?id=behavioral-physics-simulation</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.85</priority>
   </url>
 </urlset>

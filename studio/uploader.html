@@ -449,6 +449,7 @@
     </div>
     <div class="header-actions">
       <button id="btn-new-project" class="text-action is-strong">+ New Project</button>
+      <button id="btn-optimize-all" class="text-action">Optimize Media</button>
       <button id="btn-rebuild" class="text-action">Rebuild Database</button>
       <a href="../index.html" target="_blank" class="text-action is-strong">Open Portfolio ↗</a>
     </div>
@@ -478,6 +479,11 @@
         <span class="editor-path" id="editor-slug"></span>
       </div>
 
+      <div class="drop-top" style="margin-bottom:-24px;">
+        <span>Auto-Compression</span>
+        <span>Images &amp; GIFs -> WebP (2200px / 1280px) · Videos -> 1080p MP4</span>
+      </div>
+
       <div class="media-grid" id="media-grid"></div>
 
       <section class="gallery-section">
@@ -486,9 +492,9 @@
           <span id="gallery-count">0 items</span>
         </div>
         <div class="multi-dropzone" id="multi-dropzone" tabindex="0" role="button">
-          <span class="brief-line">Drop multiple images or videos (01-detail.webp, 02-diagram.webp, 03-clip.mp4) to build the borderless grid underneath the cover.</span>
+          <span class="brief-line">Drop multiple images, GIFs, or videos (01-detail.png, 02-diagram.gif, 03-clip.mov) to auto-compress and build the borderless grid underneath the cover.</span>
           <span class="drop-trigger">+ Select Files ↑</span>
-          <input id="multi-file-input" type="file" multiple accept=".webp,.png,.jpg,.jpeg,.gif,.mp4,.webm,.svg" style="display:none">
+          <input id="multi-file-input" type="file" multiple accept=".webp,.png,.jpg,.jpeg,.gif,.tif,.tiff,.bmp,.avif,.svg,.mp4,.mov,.webm,.avi,.mkv,.m4v" style="display:none">
         </div>
         <div class="gallery-strip" id="gallery-strip"></div>
       </section>
@@ -561,10 +567,16 @@
     const toast = document.getElementById('toast');
     const form = document.getElementById('meta-form');
 
+    function formatBytes(bytes = 0) {
+      if (bytes < 1024) return `${bytes} B`;
+      if (bytes < 1024 * 1024) return `${Math.round(bytes / 1024)} KB`;
+      return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+    }
+
     function showToast(msg) {
       toast.textContent = msg;
       toast.classList.add('is-visible');
-      setTimeout(() => toast.classList.remove('is-visible'), 2500);
+      setTimeout(() => toast.classList.remove('is-visible'), 3200);
     }
 
     async function loadDatabase(keepSlug = true) {
@@ -625,6 +637,7 @@
       const targetName = preferredFilename
         ? `${preferredFilename.replace(/\.[^.]+$/, '')}.${ext}`
         : file.name;
+      showToast(`Compressing ${targetName}...`);
       const res = await fetch(`/api/upload?slug=${encodeURIComponent(slug)}&filename=${encodeURIComponent(targetName)}`, {
         method: 'POST',
         body: file
@@ -634,7 +647,7 @@
         showToast(`Error: ${json.error}`);
         return;
       }
-      showToast(`Uploaded ${json.filename}`);
+      showToast(`Uploaded ${json.filename} (${formatBytes(json.originalBytes)} -> ${formatBytes(json.optimizedBytes)})`);
       await loadDatabase(true);
     }
 
@@ -696,7 +709,7 @@
           </div>
           <div class="drop-preview" title="Drop file or click to upload">${previewHtml}</div>
           <p class="brief-line">${slotObj.brief}</p>
-          <input type="file" accept=".webp,.png,.jpg,.jpeg,.gif,.mp4,.webm,.svg" style="display:none">
+          <input type="file" accept=".webp,.png,.jpg,.jpeg,.gif,.tif,.tiff,.bmp,.avif,.svg,.mp4,.mov,.webm,.avi,.mkv,.m4v" style="display:none">
           <button type="button" class="drop-trigger">Drop or select file ↑</button>
         `;
 
@@ -759,7 +772,10 @@
     async function uploadMultipleFiles(slug, fileList) {
       const files = Array.from(fileList || []);
       if (!files.length) return;
+      let totalIn = 0;
+      let totalOut = 0;
       for (const file of files) {
+        showToast(`Compressing ${file.name}...`);
         const res = await fetch(`/api/upload?slug=${encodeURIComponent(slug)}&filename=${encodeURIComponent(file.name)}`, {
           method: 'POST',
           body: file
@@ -769,8 +785,10 @@
           showToast(`Error: ${json.error}`);
           return;
         }
+        totalIn += json.originalBytes || file.size;
+        totalOut += json.optimizedBytes || file.size;
       }
-      showToast(`Uploaded ${files.length} file${files.length === 1 ? '' : 's'}`);
+      showToast(`Uploaded ${files.length} file${files.length === 1 ? '' : 's'} (${formatBytes(totalIn)} -> ${formatBytes(totalOut)})`);
       await loadDatabase(true);
     }
 
@@ -895,6 +913,22 @@
         activeFilter = 'ALL';
         showToast(`Created ${json.slug}`);
         await loadDatabase(true);
+      }
+    });
+
+    document.getElementById('btn-optimize-all').addEventListener('click', async () => {
+      showToast('Optimizing media library...');
+      const res = await fetch('/api/optimize-all', { method: 'POST' });
+      const json = await res.json();
+      if (json.ok) {
+        const s = json.summary;
+        const msg = s.optimizedCount > 0
+          ? `Optimized ${s.optimizedCount} files (${formatBytes(s.totalBeforeBytes)} -> ${formatBytes(s.totalAfterBytes)})`
+          : `All ${s.scannedCount} files already optimized`;
+        showToast(msg);
+        await loadDatabase(true);
+      } else {
+        showToast(`Error: ${json.error}`);
       }
     });
 

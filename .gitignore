@@ -4,3 +4,4 @@ desktop.ini
 qa-output/
 node_modules/
 *.log
+studio/.media-cache.json

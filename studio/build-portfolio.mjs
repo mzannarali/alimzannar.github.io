@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { optimizeProjectMediaDir } from './media-optimizer.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -115,7 +116,21 @@ export async function buildPortfolio({ quiet = false } = {}) {
   const compiledMediaDir = path.join(SITE_ROOT, 'assets', 'projects');
 
   await fs.mkdir(placeholdersDir, { recursive: true });
-  await fs.mkdir(compiledMediaDir, { recursive: true });
+
+  // Clean up any legacy duplicate copies under assets/projects/
+  if (await fileExists(compiledMediaDir)) {
+    const legacyDirs = await fs.readdir(compiledMediaDir, { withFileTypes: true }).catch(() => []);
+    for (const d of legacyDirs) {
+      if (!d.isDirectory()) continue;
+      const legacySub = path.join(compiledMediaDir, d.name);
+      const legacyFiles = await fs.readdir(legacySub).catch(() => []);
+      for (const f of legacyFiles) {
+        await fs.rm(path.join(legacySub, f), { force: true }).catch(() => {});
+      }
+      await fs.rmdir(legacySub).catch(() => {});
+    }
+    await fs.rmdir(compiledMediaDir).catch(() => {});
+  }
 
   const categories = JSON.parse(await fs.readFile(categoriesPath, 'utf8'));
   const categoryMap = new Map(categories.map((c) => [c.id, c]));
@@ -137,33 +152,16 @@ export async function buildPortfolio({ quiet = false } = {}) {
     proj.priority = Number(proj.priority) || 99;
 
     const mediaDropDir = path.join(projDir, 'media');
-    await fs.mkdir(mediaDropDir, { recursive: true });
+    await optimizeProjectMediaDir(mediaDropDir);
 
     const droppedFiles = (await fs.readdir(mediaDropDir, { withFileTypes: true }))
       .filter((f) => f.isFile() && ALL_MEDIA_EXTS.has(path.extname(f.name).toLowerCase()))
       .map((f) => f.name)
       .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' }));
 
-    const targetDir = path.join(compiledMediaDir, proj.slug);
-    const copiedMediaPaths = [];
-    if (droppedFiles.length > 0) {
-      await fs.mkdir(targetDir, { recursive: true });
-      const existingOutFiles = await fs.readdir(targetDir).catch(() => []);
-      for (const oldFile of existingOutFiles) {
-        if (!droppedFiles.includes(oldFile)) {
-          await fs.rm(path.join(targetDir, oldFile), { force: true }).catch(() => {});
-        }
-      }
-      for (const fname of droppedFiles) {
-        await fs.copyFile(path.join(mediaDropDir, fname), path.join(targetDir, fname));
-        copiedMediaPaths.push(`assets/projects/${proj.slug}/${fname}`);
-      }
-    } else if (await fileExists(targetDir)) {
-      const staleFiles = await fs.readdir(targetDir).catch(() => []);
-      for (const oldFile of staleFiles) {
-        await fs.rm(path.join(targetDir, oldFile), { force: true }).catch(() => {});
-      }
-    }
+    const copiedMediaPaths = droppedFiles.map(
+      (fname) => `content/projects/${proj.slug}/media/${fname}`
+    );
 
     const existing = proj.existingMedia || {};
     const droppedImages = copiedMediaPaths.filter((p) => IMAGE_EXTS.has(path.extname(p).toLowerCase()));
@@ -177,6 +175,7 @@ export async function buildPortfolio({ quiet = false } = {}) {
 
     let coverSrc =
       droppedImages.find((p) => /^cover(\b|[-_.])/i.test(path.basename(p))) ||
+      droppedImages.find((p) => !/^motion(\b|[-_.])/i.test(path.basename(p))) ||
       droppedImages[0] ||
       null;
 
@@ -185,7 +184,7 @@ export async function buildPortfolio({ quiet = false } = {}) {
     }
 
     let motionSrc =
-      droppedMotions.find((p) => /^motion(\b|[-_.])/i.test(path.basename(p))) ||
+      copiedMediaPaths.find((p) => /^motion(\b|[-_.])/i.test(path.basename(p))) ||
       droppedMotions[0] ||
       null;
 

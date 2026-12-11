@@ -2,6 +2,11 @@ import http from 'node:http';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { SITE_ROOT, buildPortfolio } from './build-portfolio.mjs';
+import {
+  SUPPORTED_UPLOAD_EXTS,
+  optimizeMediaFile,
+  optimizeAllProjects
+} from './media-optimizer.mjs';
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -22,8 +27,8 @@ const MIME_TYPES = {
   '.ico': 'image/x-icon'
 };
 
-const ALLOWED_UPLOAD_EXTS = new Set(['.webp', '.png', '.jpg', '.jpeg', '.gif', '.mp4', '.webm', '.svg']);
-const MAX_UPLOAD_BYTES = 25 * 1024 * 1024;
+const ALLOWED_UPLOAD_EXTS = SUPPORTED_UPLOAD_EXTS;
+const MAX_UPLOAD_BYTES = 300 * 1024 * 1024;
 
 function sanitizeSlug(raw) {
   const cleaned = String(raw || '')
@@ -137,6 +142,13 @@ export function createStudioServer() {
         return sendJson(res, 200, { ok: true, slug, meta: db.meta });
       }
 
+      if (pathname === '/api/optimize-all' && req.method === 'POST') {
+        const force = reqUrl.searchParams.get('force') === '1';
+        const summary = await optimizeAllProjects(path.join(SITE_ROOT, 'content', 'projects'), { force });
+        const db = await buildPortfolio({ quiet: true });
+        return sendJson(res, 200, { ok: true, summary, meta: db.meta });
+      }
+
       if (pathname === '/api/upload' && req.method === 'POST') {
         const slug = sanitizeSlug(reqUrl.searchParams.get('slug'));
         const filename = sanitizeFilename(reqUrl.searchParams.get('filename'));
@@ -145,15 +157,20 @@ export function createStudioServer() {
 
         const mediaDir = path.join(SITE_ROOT, 'content', 'projects', slug, 'media');
         await fs.mkdir(mediaDir, { recursive: true });
+        const rawTarget = path.join(mediaDir, filename);
         const buffer = await readRequestBuffer(req, MAX_UPLOAD_BYTES);
-        await fs.writeFile(path.join(mediaDir, filename), buffer);
+        await fs.writeFile(rawTarget, buffer);
 
+        const opt = await optimizeMediaFile(rawTarget, { force: true });
         const db = await buildPortfolio({ quiet: true });
         return sendJson(res, 200, {
           ok: true,
           slug,
-          filename,
-          savedTo: `content/projects/${slug}/media/${filename}`,
+          filename: opt.outputFilename,
+          originalBytes: opt.originalBytes,
+          optimizedBytes: opt.optimizedBytes,
+          kind: opt.kind,
+          savedTo: `content/projects/${slug}/media/${opt.outputFilename}`,
           meta: db.meta
         });
       }

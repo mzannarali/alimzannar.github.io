@@ -318,6 +318,50 @@ async function run() {
     console.log('[QA LIGHTBOX]', JSON.stringify({ lbActive, lbCounter, lbClosed }));
     if (!lbClosed) throw new Error('Lightbox did not close on Escape');
 
+    // 4d: Verify optimized WebP case study route & test live PNG -> WebP upload compression
+    const gabonDbCheck = await page.evaluate(async () => {
+      const res = await fetch('/portfolio-db.json');
+      const db = await res.json();
+      const gabon = db.projects.find((p) => p.slug === 'tower-of-gabon-ai');
+      return {
+        count: gabon?.mediaItems?.length || 0,
+        allWebp: Boolean(gabon?.mediaItems?.length && gabon.mediaItems.every((m) => m.src.endsWith('.webp')))
+      };
+    });
+    console.log('[QA GABON WEBP]', JSON.stringify(gabonDbCheck));
+    if (gabonDbCheck.count !== 5 || !gabonDbCheck.allWebp) {
+      throw new Error(`Expected 5 optimized .webp items on tower-of-gabon-ai: ${JSON.stringify(gabonDbCheck)}`);
+    }
+
+    results.push(await auditRoute(page, baseUrl, '/projects/project.html?slug=tower-of-gabon-ai', {
+      waitForSelector: '.case-cover-plate',
+      screenshotName: '04d_case_study_gabon_webp.png',
+      viewport: { width: 1440, height: 900 }
+    }));
+
+    // Live upload PNG -> WebP compression test + immediate cleanup
+    const sharp = require('C:\\Users\\ali_m\\.gemini\\antigravity\\scratch\\design-studio\\node_modules\\sharp');
+    const bigPng = await sharp({
+      create: { width: 2800, height: 1800, channels: 3, background: { r: 220, g: 220, b: 220 } }
+    }).png({ compressionLevel: 0 }).toBuffer();
+    const uploadRes = await fetch(`${baseUrl}/api/upload?slug=tower-of-gabon-ai&filename=qa-temp-upload.png`, {
+      method: 'POST',
+      body: bigPng
+    });
+    const uploadJson = await uploadRes.json();
+    console.log('[QA UPLOAD COMPRESS]', JSON.stringify({
+      ok: uploadJson.ok,
+      filename: uploadJson.filename,
+      originalBytes: uploadJson.originalBytes,
+      optimizedBytes: uploadJson.optimizedBytes
+    }));
+    await fetch(`${baseUrl}/api/media?slug=tower-of-gabon-ai&filename=${encodeURIComponent(uploadJson.filename)}`, {
+      method: 'DELETE'
+    });
+    if (!uploadJson.ok || uploadJson.filename !== 'qa-temp-upload.webp' || uploadJson.optimizedBytes >= uploadJson.originalBytes) {
+      throw new Error(`Live upload compression failed: ${JSON.stringify(uploadJson)}`);
+    }
+
     // 5: Studio Manager with 4 categories, 22 projects, and Sub-Page Multi-Media Gallery dropzone
     results.push(await auditRoute(page, baseUrl, '/studio/uploader.html', {
       waitForSelector: '.project-item',

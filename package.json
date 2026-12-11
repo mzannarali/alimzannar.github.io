@@ -6,6 +6,7 @@
   "description": "AMZ Swiss Computational Design Portfolio & Local Studio CMS",
   "scripts": {
     "build": "node studio/build-portfolio.mjs",
+    "optimize": "node studio/media-optimizer.mjs",
     "studio": "node studio/server.mjs",
     "qa": "node studio/qa-capture.mjs"
   }

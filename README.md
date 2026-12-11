@@ -23,19 +23,21 @@ Press `Ctrl + C` in the terminal to stop the server when finished.
 1. Start `npm run studio` and open `http://127.0.0.1:4173/studio/uploader.html`.
 2. Filter by `All`, `BAD`, `ITECH`, `Personal`, or `Needs Media`.
 3. Click an existing project on the left (or click `+ New Project` in the top bar).
-4. Drag and drop `cover.webp` (for the homepage grid card and large sub-page lead plate) or `motion.mp4` (for homepage grid hover motion) onto a top slot, or drop multiple numbered images and videos (`01-view.webp`, `02-detail.webp`, `03-clip.mp4`) at once into the **Sub-Page Gallery** dropzone.
-   - Files save directly into `content/projects/<slug>/media/`.
-   - The database and sitemap rebuild automatically.
+4. Drag and drop any image (`.jpg`, `.png`, `.webp`, `.tiff`, `.bmp`, `.avif`), animated `.gif`, or video (`.mp4`, `.mov`, `.webm`, `.mkv`) onto a slot or the **Sub-Page Gallery** dropzone.
+   - Images resize inside `2200×1600` and convert automatically to `.webp`.
+   - Animated GIFs resize inside `1280×1080` and convert automatically to animated `.webp`.
+   - Videos transcode automatically to `1080p` H.264 `.mp4`.
+   - Compressed files save directly into `content/projects/<slug>/media/` and the database rebuilds automatically.
    - Additional media items appear in a clickable borderless seamless grid directly underneath the large cover image on the project page.
 5. Edit the title, category, priority order, origin (`BAD`, `ITECH`, or `PERSONAL`), year, tools, credits, or notes, then click `Save & Rebuild`.
 
 ### Option B: Edit Folders Directly
 1. Create a lowercase kebab-case folder:
    `content/projects/my-new-project/media/`
-2. Drop your files inside `media/`:
-   - Name your main lead still or video `cover.webp` (or `.jpg`, `.png`, `.mp4`). It shows on the homepage grid card and as the large top cover plate on the sub-page. Recommended size: `1600×900`.
-   - Name your optional homepage hover animation `motion.mp4` (or `.gif` / `.webm`). Keep `.mp4` clips under `3 MB` so GitHub Pages loads quickly.
-   - Drop any number of extra stills or videos (`01-facade.webp`, `02-diagram.png`, `03-robotic.mp4`, etc.) into `media/`. They are sorted naturally by filename and arranged automatically into the clickable borderless seamless grid below the large cover on the project sub-page.
+2. Drop your raw images, GIFs, or videos inside `media/`:
+   - Name your main lead still or video `cover.*` (e.g. `cover.png`, `cover.jpg`, or `cover.mov`). It converts automatically to `cover.webp` (or `cover.mp4`) and shows on the homepage grid card plus the large top cover plate on the sub-page.
+   - Name your optional homepage hover animation `motion.*` (`motion.mp4`, `motion.mov`, or `motion.gif`).
+   - Drop any number of extra stills, GIFs, or videos (`01-facade.png`, `02-diagram.jpg`, `03-robotic.mov`, etc.) into `media/`. On `npm run build` (or `npm run optimize`), they automatically compress, sort naturally by filename, and arrange into the clickable borderless seamless grid below the large cover on the project sub-page.
 3. Add `content/projects/my-new-project/project.json`:
 ```json
 {
